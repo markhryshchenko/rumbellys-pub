@@ -15,7 +15,7 @@
 	);
 
 	const onpress = () => {
-		context.eventEmitter.broadcast({ type: 'soundPressGeneral' });
+		context.eventEmitter.broadcast({ type: 'soundPressStep' });
 
 		const nextSmaller = [...stateConfig.betAmountOptions]
 			.sort((a, b) => b - a)

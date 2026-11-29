@@ -16,6 +16,7 @@ export type EmitterEventUi =
 	// sound
 	| { type: 'soundBetMode'; betModeKey: string }
 	| { type: 'soundPressGeneral' }
+	| { type: 'soundPressStep' } // bet + / -: a lighter click of its own
 	| { type: 'soundPressBet' }
 	// bet services
 	| { type: 'resumeBet' }

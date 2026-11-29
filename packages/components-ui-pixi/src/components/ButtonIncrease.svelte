@@ -13,7 +13,7 @@
 	const disabled = $derived(!context.stateXstateDerived.isIdle() || stateBet.betAmount === biggest);
 
 	const onpress = () => {
-		context.eventEmitter.broadcast({ type: 'soundPressGeneral' });
+		context.eventEmitter.broadcast({ type: 'soundPressStep' });
 
 		const nextBigger = [...stateConfig.betAmountOptions]
 			.sort((a, b) => a - b)

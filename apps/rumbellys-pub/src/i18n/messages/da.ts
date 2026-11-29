@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "TURBO: hurtigere spin.",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "KØB BONUS: start RUMBELLY'S ROUNDS med det samme. Der vises først en bekræftelse.",
 	"MENU: paytable, game rules, settings and sound.": "MENU: gevinsttabel, spilleregler, indstillinger og lyd.",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "PIL (telefon, under gratisspins): viser eller skjuler knappanelet.",
+	"CLOSE (X): closes the menu.": "LUK (X): lukker menuen.",
 	"Press the bet amount to choose the bet from a list.": "Tryk på indsatsbeløbet for at vælge indsatsen fra en liste.",
 	"INFO (i): the paytable with symbol payouts and win lines.": "INFO (i): gevinsttabellen med symbolgevinster og gevinstlinjer.",
 	"GAME RULES (list icon): this page.": "SPILLEREGLER (listeikon): denne side.",

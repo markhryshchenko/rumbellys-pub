@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "TURBO: putaran lebih cepat.",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "BELI BONUS: langsung memulai RUMBELLY'S ROUNDS. Konfirmasi ditampilkan terlebih dahulu.",
 	"MENU: paytable, game rules, settings and sound.": "MENU: tabel pembayaran, aturan permainan, pengaturan, dan suara.",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "PANAH (ponsel, saat putaran gratis): menampilkan atau menyembunyikan panel tombol.",
+	"CLOSE (X): closes the menu.": "TUTUP (X): menutup menu.",
 	"Press the bet amount to choose the bet from a list.": "Tekan jumlah taruhan untuk memilih taruhan dari daftar.",
 	"INFO (i): the paytable with symbol payouts and win lines.": "INFO (i): tabel pembayaran dengan pembayaran simbol dan garis kemenangan.",
 	"GAME RULES (list icon): this page.": "ATURAN PERMAINAN (ikon daftar): halaman ini.",

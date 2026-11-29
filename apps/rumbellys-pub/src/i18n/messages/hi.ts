@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "टर्बो: तेज़ स्पिन।",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "बोनस खरीदें: RUMBELLY'S ROUNDS तुरंत शुरू करता है। पहले पुष्टि दिखाई जाती है।",
 	"MENU: paytable, game rules, settings and sound.": "मेन्यू: भुगतान तालिका, खेल के नियम, सेटिंग्स और आवाज़।",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "तीर (फ़ोन, फ़्री स्पिन के दौरान): बटन पैनल दिखाता या छिपाता है।",
+	"CLOSE (X): closes the menu.": "बंद करें (X): मेनू बंद करता है।",
 	"Press the bet amount to choose the bet from a list.": "सूची से बेट चुनने के लिए बेट राशि दबाएँ।",
 	"INFO (i): the paytable with symbol payouts and win lines.": "जानकारी (i): सिंबल भुगतान और जीत लाइनों के साथ पेटेबल।",
 	"GAME RULES (list icon): this page.": "गेम नियम (सूची आइकन): यह पेज।",

@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "ターボ：スピンが速くなります。",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "ボーナス購入：RUMBELLY'S ROUNDSをすぐに開始します。先に確認画面が表示されます。",
 	"MENU: paytable, game rules, settings and sound.": "メニュー：配当表、ゲームルール、設定、サウンド。",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "矢印（スマートフォン、フリースピン中）：ボタンパネルを表示または非表示にします。",
+	"CLOSE (X): closes the menu.": "閉じる（X）：メニューを閉じます。",
 	"Press the bet amount to choose the bet from a list.": "ベット額を押すと、リストからベットを選べます。",
 	"INFO (i): the paytable with symbol payouts and win lines.": "INFO（i）：シンボル配当と当たりラインを含む配当表。",
 	"GAME RULES (list icon): this page.": "ゲームルール（リストアイコン）：このページ。",

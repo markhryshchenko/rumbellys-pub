@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "TURBO: giros más rápidos.",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "COMPRAR BONO: inicia RUMBELLY'S ROUNDS de inmediato. Primero se muestra una confirmación.",
 	"MENU: paytable, game rules, settings and sound.": "MENÚ: tabla de pagos, reglas del juego, ajustes y sonido.",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "FLECHA (móvil, durante los giros gratis): muestra u oculta el panel de botones.",
+	"CLOSE (X): closes the menu.": "CERRAR (X): cierra el menú.",
 	"Press the bet amount to choose the bet from a list.": "Pulse el importe de la apuesta para elegir la apuesta de una lista.",
 	"INFO (i): the paytable with symbol payouts and win lines.": "INFO (i): la tabla de pagos con los pagos de los símbolos y las líneas de premio.",
 	"GAME RULES (list icon): this page.": "REGLAS DEL JUEGO (icono de lista): esta página.",

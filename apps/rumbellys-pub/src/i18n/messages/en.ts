@@ -103,6 +103,9 @@ const en = {
 		"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.",
 	'MENU: paytable, game rules, settings and sound.':
 		'MENU: paytable, game rules, settings and sound.',
+	'ARROW (phone, during free spins): shows or hides the button panel.':
+		'ARROW (phone, during free spins): shows or hides the button panel.',
+	'CLOSE (X): closes the menu.': 'CLOSE (X): closes the menu.',
 	'Press the bet amount to choose the bet from a list.':
 		'Press the bet amount to choose the bet from a list.',
 	'INFO (i): the paytable with symbol payouts and win lines.':

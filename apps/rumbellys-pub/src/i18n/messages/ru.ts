@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "ТУРБО: более быстрые спины.",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "КУПИТЬ БОНУС: сразу запускает RUMBELLY'S ROUNDS. Сначала показывается подтверждение.",
 	"MENU: paytable, game rules, settings and sound.": "МЕНЮ: таблица выплат, правила игры, настройки и звук.",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "СТРЕЛКА (телефон, во время фриспинов): показывает или скрывает панель кнопок.",
+	"CLOSE (X): closes the menu.": "ЗАКРЫТЬ (X): закрывает меню.",
 	"Press the bet amount to choose the bet from a list.": "Нажмите на сумму ставки, чтобы выбрать ставку из списка.",
 	"INFO (i): the paytable with symbol payouts and win lines.": "ИНФО (i): таблица выплат с выплатами символов и линиями выигрыша.",
 	"GAME RULES (list icon): this page.": "ПРАВИЛА ИГРЫ (значок списка): эта страница.",

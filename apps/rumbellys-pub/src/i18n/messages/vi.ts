@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "TURBO: quay nhanh hơn.",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "MUA THƯỞNG: bắt đầu RUMBELLY'S ROUNDS ngay lập tức. Sẽ hiện xác nhận trước.",
 	"MENU: paytable, game rules, settings and sound.": "MENU: bảng trả thưởng, luật chơi, cài đặt và âm thanh.",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "MŨI TÊN (điện thoại, trong vòng quay miễn phí): hiện hoặc ẩn bảng nút.",
+	"CLOSE (X): closes the menu.": "ĐÓNG (X): đóng menu.",
 	"Press the bet amount to choose the bet from a list.": "Nhấn vào số tiền cược để chọn mức cược từ danh sách.",
 	"INFO (i): the paytable with symbol payouts and win lines.": "THÔNG TIN (i): bảng trả thưởng với tiền thưởng của biểu tượng và các đường thắng.",
 	"GAME RULES (list icon): this page.": "LUẬT CHƠI (biểu tượng danh sách): trang này.",

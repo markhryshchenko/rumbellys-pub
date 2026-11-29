@@ -86,6 +86,8 @@ export default {
 	"TURBO: faster spins.": "加速：更快的旋转。",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "购买奖励：立即开启RUMBELLY'S ROUNDS。会先显示确认窗口。",
 	"MENU: paytable, game rules, settings and sound.": "菜单：赔付表、游戏规则、设置和声音。",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "箭头（手机，免费旋转期间）：显示或隐藏按钮面板。",
+	"CLOSE (X): closes the menu.": "关闭（X）：关闭菜单。",
 	"Press the bet amount to choose the bet from a list.": "点击投注金额，可从列表中选择投注。",
 	"INFO (i): the paytable with symbol payouts and win lines.": "信息（i）：包含符号赔付和中奖线的赔付表。",
 	"GAME RULES (list icon): this page.": "游戏规则（列表图标）：本页面。",

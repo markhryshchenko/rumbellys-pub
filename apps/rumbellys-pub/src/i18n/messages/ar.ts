@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "تيربو: دورات أسرع.",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "شراء المكافأة: يبدأ RUMBELLY'S ROUNDS فورًا. يظهر تأكيد أولًا.",
 	"MENU: paytable, game rules, settings and sound.": "القائمة: جدول الأرباح وقواعد اللعبة والإعدادات والصوت.",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "السهم (الهاتف، أثناء الدورات المجانية): يُظهر لوحة الأزرار أو يخفيها.",
+	"CLOSE (X): closes the menu.": "إغلاق (X): يغلق القائمة.",
 	"Press the bet amount to choose the bet from a list.": "اضغط على مبلغ الرهان لاختيار الرهان من قائمة.",
 	"INFO (i): the paytable with symbol payouts and win lines.": "معلومات (i): جدول الدفع مع مدفوعات الرموز وخطوط الفوز.",
 	"GAME RULES (list icon): this page.": "قواعد اللعبة (أيقونة القائمة): هذه الصفحة.",

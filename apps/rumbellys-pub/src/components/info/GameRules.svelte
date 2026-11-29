@@ -72,6 +72,8 @@
 		<li>{t('TURBO: faster spins.')}</li>
 		<li>{t("BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.")}</li>
 		<li>{t('MENU: paytable, game rules, settings and sound.')}</li>
+		<li>{t('CLOSE (X): closes the menu.')}</li>
+		<li>{t('ARROW (phone, during free spins): shows or hides the button panel.')}</li>
 		<li>{t('INFO (i): the paytable with symbol payouts and win lines.')}</li>
 		<li>{t('GAME RULES (list icon): this page.')}</li>
 		<li>{t('SETTINGS: master, music and sound effects volume.')}</li>

@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "TURBO: nopeammat pyöräytykset.",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "OSTA BONUS: käynnistää RUMBELLY'S ROUNDSin heti. Ensin näytetään vahvistus.",
 	"MENU: paytable, game rules, settings and sound.": "VALIKKO: voittotaulukko, pelin säännöt, asetukset ja ääni.",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "NUOLI (puhelin, ilmaiskierrosten aikana): näyttää tai piilottaa painikepaneelin.",
+	"CLOSE (X): closes the menu.": "SULJE (X): sulkee valikon.",
 	"Press the bet amount to choose the bet from a list.": "Paina panoksen summaa valitaksesi panoksen listalta.",
 	"INFO (i): the paytable with symbol payouts and win lines.": "INFO (i): voittotaulukko, jossa symbolien voitot ja voittolinjat.",
 	"GAME RULES (list icon): this page.": "PELIN SÄÄNNÖT (luettelokuvake): tämä sivu.",

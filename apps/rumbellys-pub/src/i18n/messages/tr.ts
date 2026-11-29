@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "TURBO: daha hızlı dönüşler.",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "BONUS SATIN AL: RUMBELLY'S ROUNDS'u hemen başlatır. Önce bir onay gösterilir.",
 	"MENU: paytable, game rules, settings and sound.": "MENÜ: ödeme tablosu, oyun kuralları, ayarlar ve ses.",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "OK (telefon, bedava dönüşler sırasında): düğme panelini gösterir veya gizler.",
+	"CLOSE (X): closes the menu.": "KAPAT (X): menüyü kapatır.",
 	"Press the bet amount to choose the bet from a list.": "Listeden bahis seçmek için bahis tutarına basın.",
 	"INFO (i): the paytable with symbol payouts and win lines.": "BİLGİ (i): sembol ödemeleri ve kazanç çizgileriyle ödeme tablosu.",
 	"GAME RULES (list icon): this page.": "OYUN KURALLARI (liste simgesi): bu sayfa.",

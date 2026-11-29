@@ -85,6 +85,8 @@ export default {
 	"TURBO: faster spins.": "터보: 더 빠른 스핀.",
 	"BUY BONUS: start RUMBELLY'S ROUNDS right away. A confirmation is shown first.": "보너스 구매: RUMBELLY'S ROUNDS를 바로 시작합니다. 먼저 확인 창이 표시됩니다.",
 	"MENU: paytable, game rules, settings and sound.": "메뉴: 배당표, 게임 규칙, 설정, 사운드.",
+	"ARROW (phone, during free spins): shows or hides the button panel.": "화살표(휴대폰, 프리 스핀 중): 버튼 패널을 표시하거나 숨깁니다.",
+	"CLOSE (X): closes the menu.": "닫기(X): 메뉴를 닫습니다.",
 	"Press the bet amount to choose the bet from a list.": "베팅 금액을 누르면 목록에서 베팅을 선택할 수 있습니다.",
 	"INFO (i): the paytable with symbol payouts and win lines.": "정보(i): 심볼 배당과 당첨 라인이 있는 배당표.",
 	"GAME RULES (list icon): this page.": "게임 규칙(목록 아이콘): 이 페이지.",

@@ -34,7 +34,8 @@ export const winLevelMap = {
 		type: 'medium',
 		text: null,
 		presentDuration: 1.5 * SECOND,
-		sound: { sfx: undefined, bgm: undefined },
+		// medium wins: a richer jingle with the win amount (every win already has sfx_winlevel_small)
+		sound: { sfx: 'sfx_winlevel_nice', bgm: undefined },
 		animation: undefined,
 	},
 	5: {
@@ -43,7 +44,7 @@ export const winLevelMap = {
 		type: 'medium',
 		text: null,
 		presentDuration: 2.0 * SECOND,
-		sound: { sfx: undefined, bgm: undefined },
+		sound: { sfx: 'sfx_winlevel_nice', bgm: undefined },
 		animation: undefined,
 	},
 	6: {

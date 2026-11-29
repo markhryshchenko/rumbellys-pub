@@ -27,6 +27,7 @@
 		stateBet.activeBetModeKey = mode.mode;
 
 		if (mode.type === 'buy') {
+			eventEmitter.broadcast({ type: 'soundBuyBonus' });
 			eventEmitter.broadcast({ type: 'bet' });
 		}
 

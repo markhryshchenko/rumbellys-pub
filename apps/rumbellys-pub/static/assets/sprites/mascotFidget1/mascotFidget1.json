@@ -4,240 +4,240 @@
    "frame": {
     "x": 2,
     "y": 2,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_01": {
    "frame": {
-    "x": 482,
+    "x": 362,
     "y": 2,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_02": {
    "frame": {
-    "x": 962,
+    "x": 722,
     "y": 2,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_03": {
    "frame": {
-    "x": 1442,
+    "x": 1082,
     "y": 2,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_04": {
    "frame": {
     "x": 2,
-    "y": 644,
-    "w": 478,
-    "h": 640
+    "y": 484,
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_05": {
    "frame": {
-    "x": 482,
-    "y": 644,
-    "w": 478,
-    "h": 640
+    "x": 362,
+    "y": 484,
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_06": {
    "frame": {
-    "x": 962,
-    "y": 644,
-    "w": 478,
-    "h": 640
+    "x": 722,
+    "y": 484,
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_07": {
    "frame": {
-    "x": 1442,
-    "y": 644,
-    "w": 478,
-    "h": 640
+    "x": 1082,
+    "y": 484,
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_08": {
    "frame": {
     "x": 2,
-    "y": 1286,
-    "w": 478,
-    "h": 640
+    "y": 966,
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_09": {
    "frame": {
-    "x": 482,
-    "y": 1286,
-    "w": 478,
-    "h": 640
+    "x": 362,
+    "y": 966,
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_10": {
    "frame": {
-    "x": 962,
-    "y": 1286,
-    "w": 478,
-    "h": 640
+    "x": 722,
+    "y": 966,
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   },
   "mascotFidget_11": {
    "frame": {
-    "x": 1442,
-    "y": 1286,
-    "w": 478,
-    "h": 640
+    "x": 1082,
+    "y": 966,
+    "w": 358,
+    "h": 480
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    },
    "sourceSize": {
-    "w": 478,
-    "h": 640
+    "w": 358,
+    "h": 480
    }
   }
  },
@@ -246,10 +246,10 @@
   "image": "mascotFidget1.webp",
   "format": "RGBA8888",
   "size": {
-   "w": 1922,
-   "h": 1928
+   "w": 1442,
+   "h": 1448
   },
-  "scale": "1",
+  "scale": "0.75",
   "fps": 12.0
  }
 }

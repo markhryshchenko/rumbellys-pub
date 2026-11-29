@@ -4,120 +4,120 @@
    "frame": {
     "x": 2,
     "y": 2,
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    },
    "sourceSize": {
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    }
   },
   "mascotFsTrigger_37": {
    "frame": {
-    "x": 512,
+    "x": 385,
     "y": 2,
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    },
    "sourceSize": {
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    }
   },
   "mascotFsTrigger_38": {
    "frame": {
-    "x": 1022,
+    "x": 768,
     "y": 2,
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    },
    "sourceSize": {
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    }
   },
   "mascotFsTrigger_39": {
    "frame": {
-    "x": 1532,
-    "y": 2,
-    "w": 508,
-    "h": 579
+    "x": 2,
+    "y": 438,
+    "w": 381,
+    "h": 434
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    },
    "sourceSize": {
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    }
   },
   "mascotFsTrigger_40": {
    "frame": {
-    "x": 2,
-    "y": 583,
-    "w": 508,
-    "h": 579
+    "x": 385,
+    "y": 438,
+    "w": 381,
+    "h": 434
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    },
    "sourceSize": {
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    }
   },
   "mascotFsTrigger_41": {
    "frame": {
-    "x": 512,
-    "y": 583,
-    "w": 508,
-    "h": 579
+    "x": 768,
+    "y": 438,
+    "w": 381,
+    "h": 434
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    },
    "sourceSize": {
-    "w": 508,
-    "h": 579
+    "w": 381,
+    "h": 434
    }
   }
  },
@@ -126,10 +126,10 @@
   "image": "mascotFsTrigger4.webp",
   "format": "RGBA8888",
   "size": {
-   "w": 2042,
-   "h": 1164
+   "w": 1151,
+   "h": 874
   },
-  "scale": "1",
+  "scale": "0.75",
   "fps": 12.0,
   "margin": {
    "left": 40,

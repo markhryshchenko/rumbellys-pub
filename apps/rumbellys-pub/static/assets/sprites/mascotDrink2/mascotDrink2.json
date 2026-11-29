@@ -4,140 +4,140 @@
    "frame": {
     "x": 2,
     "y": 2,
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    },
    "sourceSize": {
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    }
   },
   "mascotDrink_13": {
    "frame": {
-    "x": 481,
+    "x": 362,
     "y": 2,
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    },
    "sourceSize": {
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    }
   },
   "mascotDrink_14": {
    "frame": {
-    "x": 960,
+    "x": 722,
     "y": 2,
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    },
    "sourceSize": {
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    }
   },
   "mascotDrink_15": {
    "frame": {
-    "x": 1439,
-    "y": 2,
-    "w": 477,
-    "h": 668
+    "x": 2,
+    "y": 505,
+    "w": 358,
+    "h": 501
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    },
    "sourceSize": {
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    }
   },
   "mascotDrink_16": {
    "frame": {
-    "x": 2,
-    "y": 672,
-    "w": 477,
-    "h": 668
+    "x": 362,
+    "y": 505,
+    "w": 358,
+    "h": 501
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    },
    "sourceSize": {
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    }
   },
   "mascotDrink_17": {
    "frame": {
-    "x": 481,
-    "y": 672,
-    "w": 477,
-    "h": 668
+    "x": 722,
+    "y": 505,
+    "w": 358,
+    "h": 501
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    },
    "sourceSize": {
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    }
   },
   "mascotDrink_18": {
    "frame": {
-    "x": 960,
-    "y": 672,
-    "w": 477,
-    "h": 668
+    "x": 2,
+    "y": 1008,
+    "w": 358,
+    "h": 501
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    },
    "sourceSize": {
-    "w": 477,
-    "h": 668
+    "w": 358,
+    "h": 501
    }
   }
  },
@@ -146,10 +146,10 @@
   "image": "mascotDrink2.webp",
   "format": "RGBA8888",
   "size": {
-   "w": 1918,
-   "h": 1342
+   "w": 1082,
+   "h": 1511
   },
-  "scale": "1",
+  "scale": "0.75",
   "fps": 12.0,
   "margin": {
    "left": 10,

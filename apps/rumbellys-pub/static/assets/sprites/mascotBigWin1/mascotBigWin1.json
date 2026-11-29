@@ -4,240 +4,240 @@
    "frame": {
     "x": 2,
     "y": 2,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_01": {
    "frame": {
-    "x": 479,
+    "x": 360,
     "y": 2,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_02": {
    "frame": {
-    "x": 956,
+    "x": 718,
     "y": 2,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_03": {
    "frame": {
-    "x": 1433,
-    "y": 2,
-    "w": 475,
-    "h": 636
+    "x": 2,
+    "y": 481,
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_04": {
    "frame": {
-    "x": 2,
-    "y": 640,
-    "w": 475,
-    "h": 636
+    "x": 360,
+    "y": 481,
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_05": {
    "frame": {
-    "x": 479,
-    "y": 640,
-    "w": 475,
-    "h": 636
+    "x": 718,
+    "y": 481,
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_06": {
    "frame": {
-    "x": 956,
-    "y": 640,
-    "w": 475,
-    "h": 636
+    "x": 2,
+    "y": 960,
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_07": {
    "frame": {
-    "x": 1433,
-    "y": 640,
-    "w": 475,
-    "h": 636
+    "x": 360,
+    "y": 960,
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_08": {
    "frame": {
-    "x": 2,
-    "y": 1278,
-    "w": 475,
-    "h": 636
+    "x": 718,
+    "y": 960,
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_09": {
    "frame": {
-    "x": 479,
-    "y": 1278,
-    "w": 475,
-    "h": 636
+    "x": 2,
+    "y": 1439,
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_10": {
    "frame": {
-    "x": 956,
-    "y": 1278,
-    "w": 475,
-    "h": 636
+    "x": 360,
+    "y": 1439,
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   },
   "mascotBigWin_11": {
    "frame": {
-    "x": 1433,
-    "y": 1278,
-    "w": 475,
-    "h": 636
+    "x": 718,
+    "y": 1439,
+    "w": 356,
+    "h": 477
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    },
    "sourceSize": {
-    "w": 475,
-    "h": 636
+    "w": 356,
+    "h": 477
    }
   }
  },
@@ -246,10 +246,10 @@
   "image": "mascotBigWin1.webp",
   "format": "RGBA8888",
   "size": {
-   "w": 1910,
-   "h": 1916
+   "w": 1076,
+   "h": 1918
   },
-  "scale": "1",
+  "scale": "0.75",
   "fps": 12.0,
   "margin": {
    "left": 64,

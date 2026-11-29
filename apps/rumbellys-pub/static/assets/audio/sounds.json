@@ -37,191 +37,83 @@
 		],
 		"jng_intro_fs": [
 			203000,
-			2002.608
+			2600.0
 		],
 		"sfx_anticipation": [
 			207000,
 			7321.678
 		],
-		"sfx_anticipation_start": [
-			216000,
-			1005.17
-		],
 		"sfx_bigwin_coinloop": [
-			219000,
+			216000,
 			4900.0,
 			true
 		],
 		"sfx_btn_general": [
-			225000,
+			222000,
 			86.304
 		],
 		"sfx_btn_spin": [
-			227000,
+			224000,
 			610.0
 		],
-		"sfx_fs_respins": [
-			229000,
-			4068.209
-		],
-		"sfx_multiplier_combine_a": [
-			235000,
-			1208.798
-		],
-		"sfx_multiplier_combine_b": [
-			238000,
-			1056.054
-		],
-		"sfx_multiplier_explosion_a": [
-			241000,
-			769.297
-		],
-		"sfx_multiplier_explosion_b": [
-			243000,
-			2046.599
-		],
-		"sfx_multiplier_explosion_c": [
-			247000,
-			1212.177
-		],
 		"sfx_multiplier_landing": [
-			250000,
+			226000,
 			1200.0
 		],
-		"sfx_multiplier_reset": [
-			253000,
-			584.399
-		],
-		"sfx_multiplier_up": [
-			255000,
-			1499.297
-		],
-		"sfx_multiplier_update": [
-			258000,
-			1607.8
-		],
-		"sfx_multiplier_win": [
-			261000,
-			3791.701
-		],
 		"sfx_reel_stop_1": [
-			266000,
+			229000,
 			280.0
 		],
-		"sfx_reel_stop_2": [
-			268000,
-			246.689
-		],
-		"sfx_reel_stop_3": [
-			270000,
-			240.998
-		],
-		"sfx_reel_stop_4": [
-			272000,
-			241.995
-		],
-		"sfx_reel_stop_5": [
-			274000,
-			244.535
-		],
-		"sfx_royals_landing": [
-			276000,
-			1199.206
-		],
-		"sfx_scatter_reveal": [
-			279000,
-			1487.392
-		],
 		"sfx_scatter_stop_1": [
-			282000,
+			231000,
 			1100.0
 		],
 		"sfx_scatter_stop_2": [
-			285000,
+			234000,
 			1100.0
 		],
 		"sfx_scatter_stop_3": [
-			288000,
+			237000,
 			1100.0
 		],
 		"sfx_scatter_stop_4": [
-			291000,
+			240000,
 			1100.0
 		],
 		"sfx_scatter_stop_5": [
-			294000,
+			243000,
 			1100.0
 		],
-		"sfx_scatter_win": [
-			297000,
-			1992.993
-		],
 		"sfx_scatter_win_v2": [
-			300000,
-			3670.295
+			246000,
+			2450.0
 		],
 		"sfx_superfreespin": [
-			305000,
-			6000.0
-		],
-		"sfx_symbols_landing": [
-			312000,
-			1208.413
-		],
-		"sfx_wild_explode": [
-			315000,
-			1401.202
-		],
-		"sfx_winlevel_end": [
-			318000,
-			1998.889
+			250000,
+			2900.0
 		],
 		"sfx_winlevel_nice": [
-			321000,
-			1474.308
+			254000,
+			1700.0
 		],
 		"sfx_winlevel_small": [
-			324000,
-			1000.59
-		],
-		"sfx_winlevel_standard": [
-			327000,
-			1250.0
-		],
-		"sfx_winlevel_substantial": [
-			330000,
-			2490.295
+			257000,
+			1300.0
 		],
 		"sfx_youwon_panel": [
-			334000,
-			2996.689
-		],
-		"tumble_win_1": [
-			338000,
-			996.19
-		],
-		"tumble_win_2": [
-			340000,
-			1134.694
-		],
-		"tumble_win_3": [
-			343000,
-			1134.807
-		],
-		"tumble_win_4": [
-			346000,
-			998.798
-		],
-		"tumble_win_5": [
-			348000,
-			989.592
+			260000,
+			2300.0
 		],
 		"sfx_btn_bet_step": [
-			350000,
+			264000,
 			55.011
 		],
+		"sfx_buy_bonus": [
+			266000,
+			2600.0
+		],
 		"sfx_mug_landing": [
-			352000,
+			270000,
 			650.0
 		]
 	},
@@ -258,9 +150,6 @@
 		"sfx_anticipation": {
 			"volume": 1
 		},
-		"sfx_anticipation_start": {
-			"volume": 1
-		},
 		"sfx_bigwin_coinloop": {
 			"volume": 1
 		},
@@ -270,58 +159,10 @@
 		"sfx_btn_spin": {
 			"volume": 1
 		},
-		"sfx_fs_respins": {
-			"volume": 1
-		},
-		"sfx_multiplier_combine_a": {
-			"volume": 1
-		},
-		"sfx_multiplier_combine_b": {
-			"volume": 1
-		},
-		"sfx_multiplier_explosion_a": {
-			"volume": 1
-		},
-		"sfx_multiplier_explosion_b": {
-			"volume": 1
-		},
-		"sfx_multiplier_explosion_c": {
-			"volume": 1
-		},
 		"sfx_multiplier_landing": {
 			"volume": 1
 		},
-		"sfx_multiplier_reset": {
-			"volume": 1
-		},
-		"sfx_multiplier_up": {
-			"volume": 1
-		},
-		"sfx_multiplier_update": {
-			"volume": 1
-		},
-		"sfx_multiplier_win": {
-			"volume": 1
-		},
 		"sfx_reel_stop_1": {
-			"volume": 1
-		},
-		"sfx_reel_stop_2": {
-			"volume": 1
-		},
-		"sfx_reel_stop_3": {
-			"volume": 1
-		},
-		"sfx_reel_stop_4": {
-			"volume": 1
-		},
-		"sfx_reel_stop_5": {
-			"volume": 1
-		},
-		"sfx_royals_landing": {
-			"volume": 1
-		},
-		"sfx_scatter_reveal": {
 			"volume": 1
 		},
 		"sfx_scatter_stop_1": {
@@ -339,22 +180,10 @@
 		"sfx_scatter_stop_5": {
 			"volume": 1
 		},
-		"sfx_scatter_win": {
-			"volume": 1
-		},
 		"sfx_scatter_win_v2": {
 			"volume": 1
 		},
 		"sfx_superfreespin": {
-			"volume": 1
-		},
-		"sfx_symbols_landing": {
-			"volume": 1
-		},
-		"sfx_wild_explode": {
-			"volume": 1
-		},
-		"sfx_winlevel_end": {
 			"volume": 1
 		},
 		"sfx_winlevel_nice": {
@@ -363,31 +192,13 @@
 		"sfx_winlevel_small": {
 			"volume": 1
 		},
-		"sfx_winlevel_standard": {
-			"volume": 1
-		},
-		"sfx_winlevel_substantial": {
-			"volume": 1
-		},
 		"sfx_youwon_panel": {
 			"volume": 1
 		},
-		"tumble_win_1": {
-			"volume": 1
-		},
-		"tumble_win_2": {
-			"volume": 1
-		},
-		"tumble_win_3": {
-			"volume": 1
-		},
-		"tumble_win_4": {
-			"volume": 1
-		},
-		"tumble_win_5": {
-			"volume": 1
-		},
 		"sfx_btn_bet_step": {
+			"volume": 1
+		},
+		"sfx_buy_bonus": {
 			"volume": 1
 		},
 		"sfx_mug_landing": {

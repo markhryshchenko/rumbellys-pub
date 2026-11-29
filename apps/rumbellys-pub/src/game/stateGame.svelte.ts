@@ -35,6 +35,11 @@ const onSymbolLand = ({ rawSymbol }: { rawSymbol: RawSymbol }) => {
 			name: 'sfx_multiplier_landing',
 		});
 	}
+
+	// the mug (H5) fills the mug meter only in the bonus, so it clinks only there
+	if (rawSymbol.name === 'H5' && stateGame.gameType === 'freegame') {
+		eventEmitter.broadcast({ type: 'soundOnce', name: 'sfx_mug_landing' });
+	}
 };
 
 const board = _.range(BOARD_DIMENSIONS.x).map((reelIndex) => {

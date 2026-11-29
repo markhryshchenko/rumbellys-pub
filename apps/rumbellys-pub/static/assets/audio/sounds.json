@@ -41,7 +41,7 @@
 		],
 		"sfx_anticipation": [
 			207000,
-			7685.034
+			7321.678
 		],
 		"sfx_anticipation_start": [
 			216000,
@@ -58,167 +58,171 @@
 		],
 		"sfx_btn_spin": [
 			240000,
-			1005.601
+			610.0
 		],
 		"sfx_fs_respins": [
-			243000,
+			242000,
 			4068.209
 		],
 		"sfx_multiplier_combine_a": [
-			249000,
+			248000,
 			1208.798
 		],
 		"sfx_multiplier_combine_b": [
-			252000,
+			251000,
 			1056.054
 		],
 		"sfx_multiplier_explosion_a": [
-			255000,
+			254000,
 			769.297
 		],
 		"sfx_multiplier_explosion_b": [
-			257000,
+			256000,
 			2046.599
 		],
 		"sfx_multiplier_explosion_c": [
-			261000,
+			260000,
 			1212.177
 		],
 		"sfx_multiplier_landing": [
-			264000,
-			1001.859
+			263000,
+			1200.0
 		],
 		"sfx_multiplier_reset": [
-			267000,
+			266000,
 			584.399
 		],
 		"sfx_multiplier_up": [
-			269000,
+			268000,
 			1499.297
 		],
 		"sfx_multiplier_update": [
-			272000,
+			271000,
 			1607.8
 		],
 		"sfx_multiplier_win": [
-			275000,
+			274000,
 			3791.701
 		],
 		"sfx_reel_stop_1": [
-			280000,
-			243.605
+			279000,
+			280.0
 		],
 		"sfx_reel_stop_2": [
-			282000,
+			281000,
 			246.689
 		],
 		"sfx_reel_stop_3": [
-			284000,
+			283000,
 			240.998
 		],
 		"sfx_reel_stop_4": [
-			286000,
+			285000,
 			241.995
 		],
 		"sfx_reel_stop_5": [
-			288000,
+			287000,
 			244.535
 		],
 		"sfx_royals_landing": [
-			290000,
+			289000,
 			1199.206
 		],
 		"sfx_scatter_reveal": [
-			293000,
+			292000,
 			1487.392
 		],
 		"sfx_scatter_stop_1": [
-			296000,
-			994.898
+			295000,
+			1100.0
 		],
 		"sfx_scatter_stop_2": [
 			298000,
-			1345.624
+			1100.0
 		],
 		"sfx_scatter_stop_3": [
 			301000,
-			1060.499
+			1100.0
 		],
 		"sfx_scatter_stop_4": [
 			304000,
-			1002.177
+			1100.0
 		],
 		"sfx_scatter_stop_5": [
 			307000,
-			997.506
+			1100.0
 		],
 		"sfx_scatter_win": [
-			309000,
+			310000,
 			1992.993
 		],
 		"sfx_scatter_win_v2": [
-			312000,
+			313000,
 			3670.295
 		],
 		"sfx_superfreespin": [
-			317000,
+			318000,
 			6000.0
 		],
 		"sfx_symbols_landing": [
-			324000,
+			325000,
 			1208.413
 		],
 		"sfx_wild_explode": [
-			327000,
+			328000,
 			1401.202
 		],
 		"sfx_winlevel_end": [
-			330000,
+			331000,
 			1998.889
 		],
 		"sfx_winlevel_nice": [
-			333000,
+			334000,
 			1474.308
 		],
 		"sfx_winlevel_small": [
-			336000,
+			337000,
 			1000.59
 		],
 		"sfx_winlevel_standard": [
-			339000,
+			340000,
 			1250.0
 		],
 		"sfx_winlevel_substantial": [
-			342000,
+			343000,
 			2490.295
 		],
 		"sfx_youwon_panel": [
-			346000,
+			347000,
 			2996.689
 		],
 		"tumble_win_1": [
-			350000,
+			351000,
 			996.19
 		],
 		"tumble_win_2": [
-			352000,
+			353000,
 			1134.694
 		],
 		"tumble_win_3": [
-			355000,
+			356000,
 			1134.807
 		],
 		"tumble_win_4": [
-			358000,
+			359000,
 			998.798
 		],
 		"tumble_win_5": [
-			360000,
+			361000,
 			989.592
 		],
 		"sfx_btn_bet_step": [
-			362000,
+			363000,
 			55.011
+		],
+		"sfx_mug_landing": [
+			365000,
+			650.0
 		]
 	},
 	"src": [
@@ -384,6 +388,9 @@
 			"volume": 1
 		},
 		"sfx_btn_bet_step": {
+			"volume": 1
+		},
+		"sfx_mug_landing": {
 			"volume": 1
 		}
 	}

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { ButtonProps } from 'components-pixi';
-	import { stateBet, stateBetDerived, stateConfig } from 'state-shared';
+	import { stateBet, stateConfig } from 'state-shared';
+	import { stepBetLevel } from 'utils-shared/betLevel';
 
 	import UiButton from './UiButton.svelte';
 	import { getContext } from '../context';
@@ -9,17 +10,13 @@
 	const props: Partial<Omit<ButtonProps, 'children'>> = $props();
 	const context = getContext();
 	const sizes = { width: UI_BASE_SIZE, height: UI_BASE_SIZE };
-	const biggest = $derived(stateConfig.betAmountOptions[stateConfig.betAmountOptions.length - 1]);
-	const disabled = $derived(!context.stateXstateDerived.isIdle() || stateBet.betAmount === biggest);
+	// Engine: only the bet levels from /wallet/authenticate, stop at the biggest one
+	const biggest = $derived(Math.max(...stateConfig.betAmountOptions));
+	const disabled = $derived(!context.stateXstateDerived.isIdle() || stateBet.betAmount >= biggest);
 
 	const onpress = () => {
 		context.eventEmitter.broadcast({ type: 'soundPressStep' });
-
-		const nextBigger = [...stateConfig.betAmountOptions]
-			.sort((a, b) => a - b)
-			.find((option) => option > stateBet.betAmount);
-
-		stateBetDerived.setBetAmount(nextBigger || biggest);
+		stateBet.betAmount = stepBetLevel(stateConfig.betAmountOptions, stateBet.betAmount, 1);
 	};
 </script>
 

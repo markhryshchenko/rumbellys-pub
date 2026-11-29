@@ -38,6 +38,8 @@ export default {
 	'AUTO PLAY HAS STOPPED DUE TO': '自动游戏已停止，原因：',
 	'INSUFFICIENT FUNDS TO PLACE THIS BET. PLEASE ADD FUNDS TO YOUR ACCOUNT OR LOWER THE BET LEVEL.':
 		'余额不足，无法进行此投注。请为账户充值或降低投注额。',
+	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
+		'此投注超过该模式的上限（{max}）。请降低投注额。',
 	'LOSS LIMIT REACHED': '已达到亏损上限',
 	'SINGLE WIN LIMIT REACHED': '已达到单次赢额上限',
 	'{current} OF {total}': '{current} / {total}',

@@ -37,6 +37,8 @@ export default {
 	'AUTO PLAY HAS STOPPED DUE TO': '자동 플레이가 중지된 이유:',
 	'INSUFFICIENT FUNDS TO PLACE THIS BET. PLEASE ADD FUNDS TO YOUR ACCOUNT OR LOWER THE BET LEVEL.':
 		'이 베팅에 필요한 잔액이 부족합니다. 계정에 입금하거나 베팅 금액을 낮추세요.',
+	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
+		'이 베팅은 이 모드의 한도({max})를 초과합니다. 베팅 레벨을 낮춰 주세요.',
 	'LOSS LIMIT REACHED': '손실 한도에 도달했습니다',
 	'SINGLE WIN LIMIT REACHED': '단일 당첨 한도에 도달했습니다',
 	'{current} OF {total}': '{current} / {total}',

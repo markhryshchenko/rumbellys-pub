@@ -18,6 +18,16 @@
 	const props: Props = $props();
 
 	let authenticated = $state(false);
+	// Engine: a wrong rgs_url or session must stop the game with a clear error, not load it with
+	// sample bet levels and no balance. Text is English: translations load after this step.
+	let connectionError = $state<null | string>(null);
+
+	const errorCode = (error: unknown) => {
+		const value = error as { error?: unknown; message?: unknown } | undefined;
+		if (typeof value?.error === 'string') return value.error;
+		if (error instanceof Error) return error.message;
+		return '';
+	};
 
 	const authenticate = async () => {
 		try {
@@ -74,6 +84,16 @@
 				stateConfig.betMenuOptions = stateConfig.betAmountOptions.filter((_, index) =>
 					MOST_USED_BET_INDEXES.includes(index),
 				);
+				// every mode has its own largest bet: { mode: 'BONUS', costMultiplier: 70, maxBet }
+				const gameModes = (authenticateData.config as { gameModes?: unknown }).gameModes;
+				stateConfig.modeMaxBet = Object.fromEntries(
+					(Array.isArray(gameModes) ? gameModes : [])
+						.filter((gameMode) => gameMode?.mode && gameMode?.maxBet > 0)
+						.map((gameMode) => [
+							String(gameMode.mode).toUpperCase(),
+							gameMode.maxBet / API_AMOUNT_MULTIPLIER,
+						]),
+				);
 				// default bet from the RGS; an active round below sets its own bet
 				const defaultBet =
 					pickDefaultBet(
@@ -120,7 +140,7 @@
 			}
 		} catch (error) {
 			console.error(error);
-			stateModal.modal = { name: 'error', error };
+			connectionError = errorCode(error);
 		}
 	};
 
@@ -154,16 +174,9 @@
 		}
 	};
 
-	const isKnownCurrency = (code: string) => {
-		if (!code) return false;
-		if (['XGC', 'XSC', 'XEC'].includes(code)) return true;
-		try {
-			new Intl.NumberFormat('en', { style: 'currency', currency: code });
-			return true;
-		} catch {
-			return false;
-		}
-	};
+	// Engine currency codes are 3 to 5 letters and not all ISO 4217 (USDT); the formatter knows the
+	// Engine table and shows other codes after the number
+	const isKnownCurrency = (code: string) => /^[A-Z]{3,5}$/.test(code);
 
 	onMount(async () => {
 		if(stateUrlDerived.replay()) {
@@ -178,6 +191,60 @@
 	});
 </script>
 
-{#if authenticated}
+{#if connectionError !== null}
+	<div class="connection-error" role="alert">
+		<p class="title">Unable to connect to the game server.</p>
+		<p>Please check your connection and reload the game.</p>
+		{#if connectionError}
+			<p class="code">{connectionError}</p>
+		{/if}
+		<button type="button" onclick={() => window.location.reload()}>RELOAD</button>
+	</div>
+{:else if authenticated}
 	{@render props.children()}
 {/if}
+
+<style>
+	.connection-error {
+		position: fixed;
+		inset: 0;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 0.5rem;
+		padding: 1rem;
+		box-sizing: border-box;
+		background: #140c08;
+		color: #fff4dc;
+		font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+		font-size: clamp(0.75rem, 3vw, 1rem);
+		text-align: center;
+	}
+
+	p {
+		margin: 0;
+	}
+
+	.title {
+		font-weight: 700;
+		font-size: 1.25em;
+	}
+
+	.code {
+		opacity: 0.6;
+		font-size: 0.85em;
+	}
+
+	button {
+		margin-top: 0.75rem;
+		padding: 0.5rem 1.5rem;
+		border: 3px solid #1a0f08;
+		border-radius: 0.6rem;
+		background: #f2b632;
+		color: #1a0f08;
+		font: inherit;
+		font-weight: 700;
+		cursor: pointer;
+	}
+</style>

@@ -37,6 +37,8 @@ export default {
 	'AUTO PLAY HAS STOPPED DUE TO': 'АВТОИГРА ОСТАНОВЛЕНА ПО ПРИЧИНЕ:',
 	'INSUFFICIENT FUNDS TO PLACE THIS BET. PLEASE ADD FUNDS TO YOUR ACCOUNT OR LOWER THE BET LEVEL.':
 		'НЕДОСТАТОЧНО СРЕДСТВ ДЛЯ ЭТОЙ СТАВКИ. ПОПОЛНИТЕ СЧЁТ ИЛИ УМЕНЬШИТЕ СТАВКУ.',
+	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
+		'ЭТА СТАВКА ВЫШЕ ЛИМИТА ДЛЯ ЭТОГО РЕЖИМА ({max}). УМЕНЬШИТЕ СТАВКУ.',
 	'LOSS LIMIT REACHED': 'ДОСТИГНУТ ЛИМИТ ПРОИГРЫША',
 	'SINGLE WIN LIMIT REACHED': 'ДОСТИГНУТ ЛИМИТ РАЗОВОГО ВЫИГРЫША',
 	'{current} OF {total}': '{current} ИЗ {total}',

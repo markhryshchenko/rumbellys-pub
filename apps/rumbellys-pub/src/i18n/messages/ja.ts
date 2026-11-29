@@ -37,6 +37,8 @@ export default {
 	'AUTO PLAY HAS STOPPED DUE TO': 'オートプレイが停止しました。理由：',
 	'INSUFFICIENT FUNDS TO PLACE THIS BET. PLEASE ADD FUNDS TO YOUR ACCOUNT OR LOWER THE BET LEVEL.':
 		'このベットに必要な残高が不足しています。アカウントに入金するか、ベット額を下げてください。',
+	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
+		'このベットはこのモードの上限（{max}）を超えています。ベットレベルを下げてください。',
 	'LOSS LIMIT REACHED': '損失上限に達しました',
 	'SINGLE WIN LIMIT REACHED': '1回の獲得上限に達しました',
 	'{current} OF {total}': '{current} / {total}',

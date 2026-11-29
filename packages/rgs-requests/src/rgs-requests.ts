@@ -66,7 +66,8 @@ export const requestBet = async (options: {
 			mode: options.mode,
 			currency: options.currency,
 			sessionID: options.sessionID,
-			amount: options.amount * API_AMOUNT_MULTIPLIER,
+			// the RGS takes integers only: 0.07 * 1000000 is 70000.00000000001 in JS (ERR_VAL)
+			amount: Math.round(options.amount * API_AMOUNT_MULTIPLIER),
 		},
 	});
 

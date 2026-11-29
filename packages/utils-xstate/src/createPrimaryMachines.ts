@@ -1,22 +1,31 @@
 import { fromPromise } from 'xstate';
 
 import { API_AMOUNT_MULTIPLIER } from 'constants-shared/bet';
-import { stateBet, stateBetDerived, stateUrlDerived, stateModal } from 'state-shared';
+import { stateBet, stateBetDerived, stateConfig, stateUrlDerived, stateModal } from 'state-shared';
 import { requestBet, requestEndRound } from 'rgs-requests';
 
 import type { BaseBet } from './types';
 
 // Engine: never send /play when the balance cannot cover the bet (incl. the bought mode's cost).
+// Engine: also never send a bet above the mode's own maxBet (config.gameModes), the RGS rejects it.
 const checkBalanceForBet = ({ onError }: { onError: () => void }) => {
 	const mode = stateBetDerived.activeBetMode();
 	const cost =
 		mode?.type === 'buy' ? stateBet.betAmount * mode.costMultiplier : stateBetDerived.betCost();
-	if (cost > 0 && cost <= stateBet.balanceAmount) return;
+	const modeMaxBet = stateConfig.modeMaxBet[stateBet.activeBetModeKey.toUpperCase()];
+	const message =
+		modeMaxBet !== undefined && stateBet.betAmount > modeMaxBet
+			? 'modeMaxBet'
+			: cost > 0 && cost <= stateBet.balanceAmount
+				? null
+				: 'insufficientFunds';
+	if (!message) return;
 
 	onError();
+	const fromAutoplay = stateBet.autoSpinsCounter > 0;
 	stateBet.autoSpinsCounter = 0;
-	stateModal.modal = { name: 'autoSpinMessage', message: 'insufficientFunds' };
-	throw Error('Insufficient funds for this bet');
+	stateModal.modal = { name: 'autoSpinMessage', message, fromAutoplay };
+	throw Error(`Bet not sent: ${message}`);
 };
 
 const handleRequestBet = async ({ onError }: { onError: () => void }) => {

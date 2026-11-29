@@ -23,7 +23,9 @@ type ModalAutoSpin = {
 
 type ModalAutoSpinMessage = {
 	name: 'autoSpinMessage';
-	message: 'insufficientFunds' | 'lossLimitReached' | 'singleWinLimitReached';
+	message: 'insufficientFunds' | 'lossLimitReached' | 'singleWinLimitReached' | 'modeMaxBet';
+	// the "auto play has stopped" line is shown only when autoplay was running
+	fromAutoplay?: boolean;
 };
 
 type ModalPayTable = {

@@ -37,6 +37,8 @@ export default {
 	'AUTO PLAY HAS STOPPED DUE TO': 'توقف اللعب التلقائي بسبب',
 	'INSUFFICIENT FUNDS TO PLACE THIS BET. PLEASE ADD FUNDS TO YOUR ACCOUNT OR LOWER THE BET LEVEL.':
 		'الرصيد غير كافٍ لهذا الرهان. يرجى إضافة رصيد إلى حسابك أو تخفيض الرهان.',
+	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
+		'هذا الرهان أعلى من الحد المسموح لهذا الوضع ({max}). يرجى تخفيض مستوى الرهان.',
 	'LOSS LIMIT REACHED': 'تم بلوغ حد الخسارة',
 	'SINGLE WIN LIMIT REACHED': 'تم بلوغ حد الربح الفردي',
 	'{current} OF {total}': '{current} من {total}',

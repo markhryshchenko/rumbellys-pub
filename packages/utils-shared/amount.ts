@@ -1,6 +1,4 @@
-import { stateI18n } from 'state-shared';
-
-import { BOOK_AMOUNT_MULTIPLIER } from 'constants-shared/bet';
+import { BOOK_AMOUNT_MULTIPLIER, SMALLEST_WIN_MULTIPLIER } from 'constants-shared/bet';
 import { stateBet } from 'state-shared';
 
 import { formatCurrency } from './currency';
@@ -26,9 +24,13 @@ export const bookEventAmountToNormalisedAmount = (bookEventAmount: number) => {
 
 export const numberToFloat = (value: number) => Number.parseFloat(`${value}`);
 
-// decimals per currency, "10.00 SC" for social coins, extra decimals for sub-cent wins (currency.ts)
+// Engine currency table (currency.ts); a bet under 0.10 USD gets a 3rd decimal for its 0.1x wins
 export const numberToCurrencyString = (value: number) =>
-	formatCurrency(numberToFloat(value), stateBet.currency, stateI18n.i18n.locale || 'en');
+	formatCurrency(
+		numberToFloat(value),
+		stateBet.currency,
+		stateBet.betAmount * SMALLEST_WIN_MULTIPLIER,
+	);
 
 export const bookEventAmountToCurrencyString = (bookEventAmount: number) => {
 	const normalisedAmount = bookEventAmountToNormalisedAmount(bookEventAmount);

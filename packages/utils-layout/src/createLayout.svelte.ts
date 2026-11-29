@@ -47,9 +47,12 @@ export const createLayout = (layoutOptions: {
 		if (deviceWidth <= CANVAS_SIZE_TYPE_BREAK_POINTS.largeTablet) return 'largeTablet' as const;
 		return 'desktop' as const;
 	};
-	const layoutType = () => {
-		if (canvasRatioType() === 'almostSquare') return 'tablet' as const;
+	// An almost square canvas (5:4 monitors, a near square browser window, foldables) gets the
+	// desktop or the portrait layout by its side: the 'tablet' layout is not designed (it lost the
+	// desktop extras, e.g. the parrot, and its buttons ran into the scene).
+	const layoutType = (): 'desktop' | 'portrait' | 'landscape' | 'tablet' => {
 		if (canvasRatioType() === 'longHeight') return 'portrait' as const;
+		if (canvasRatioType() === 'almostSquare' && canvasRatio() < 1) return 'portrait' as const;
 		if (canvasSizeType() === 'mobile' || canvasSizeType() === 'smallMobile')
 			return 'landscape' as const;
 		return 'desktop' as const;

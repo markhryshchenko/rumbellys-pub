@@ -43,6 +43,9 @@ export type LabelProps = {
 	stacked?: boolean;
 	// the amount's font gets smaller when the text is wider than this (label's local px)
 	valueMaxWidth?: number;
+	// one line, the amount right after the caption ("BALANCE $10.00"): 'left' starts at x 0,
+	// 'center' is centred on x 0, 'right' ends at x 0 (portrait bottom row)
+	inline?: 'left' | 'center' | 'right';
 };
 
 export type LayoutUiProps = {

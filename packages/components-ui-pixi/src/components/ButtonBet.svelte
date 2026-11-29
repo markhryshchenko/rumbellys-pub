@@ -10,7 +10,7 @@
 	import UiRound from './UiRound.svelte';
 	import UiIcon from './UiIcon.svelte';
 	import ButtonBetProvider from './ButtonBetProvider.svelte';
-	import { UI_BASE_SIZE } from '../constants';
+	import { UI_BASE_SIZE, UI_COLORS } from '../constants';
 	import { getContext } from '../context';
 
 	const props: Partial<Omit<ButtonProps, 'children'>> = $props();
@@ -56,7 +56,7 @@
 				<UiRound
 					{...center}
 					diameter={sizes.width}
-					fillAlpha={0.65}
+					fillAlpha={UI_COLORS.spinFillAlpha}
 					{hovered}
 					{pressed}
 					disabled={disabled || key === 'spin_disabled' || key === 'stop_disabled'}

@@ -36,10 +36,99 @@ export const MASCOT_ASPECT = 574 / 768; // rumbelly.webp
 
 // Where Rumbelly stands, in symbols: x / y are his feet (anchor bottom centre) from the board's
 // right / bottom edge, height is the static picture's height. He faces left.
-export type MascotPlacement = { height: number; x: number; y: number };
-export const MASCOT_PLACEMENT: Record<'normal' | 'portrait', MascotPlacement> = {
-	normal: { height: 3.6, x: 2.07, y: 1.37 }, // right of the reels
-	portrait: { height: 2.25, x: -0.95, y: 2.85 }, // in the pub scene under the reels, right side
+// `mirror`: he faces right (portrait: he stands left, on the open floor, and looks at the bar).
+export type MascotPlacement = { height: number; x: number; y: number; mirror?: boolean };
+
+// x of his feet from the board's right edge, in symbols. y and height come from the floor of the
+// background (standOnFloor): the background covers the screen and the scene is fitted into it,
+// so only the background knows where its floor is on a given screen.
+export const MASCOT_X = {
+	normal: 2.07, // right of the reels
+	// phone landscape: between the frame and the spin column (the reels move left: BOARD_SHIFT)
+	landscape: 1.62,
+};
+// Portrait: under the reels, left, on the open floor left of the bar, mirrored (faces the bar).
+// x of his feet as a part of the screen width: the floor is the background's, and a wider screen
+// shows more of it (with the reels' x he would walk into the bar on a near square window).
+export const MASCOT_PORTRAIT_SCREEN_X = 0.25;
+
+// The floor of each background picture, as parts of its width / height (x, y).
+// `back`: where the floor meets the walls, the bar and the barrels in front of it, left to
+// right. His boots never stand above it: there he would hang in the air or stand inside the bar.
+// `ahead`: he stands this much in front of it. `height`: his height (perspective of the picture).
+export type MascotFloor = { back: [number, number][]; ahead: number; height: number };
+export const MASCOT_FLOOR: Record<'normal' | 'portrait', MascotFloor> = {
+	// bg_landscape.webp: the back wall, barrel 1, barrel 2, the bar coming to the viewer
+	normal: {
+		back: [
+			[0.25, 0.69],
+			[0.6, 0.7],
+			[0.63, 0.81],
+			[0.72, 0.81],
+			[0.75, 0.91],
+			[0.84, 0.91],
+			[0.93, 0.975],
+			[1, 1],
+		],
+		ahead: 0.025,
+		height: 0.5,
+	},
+	// bg_portrait.webp: the bar's left end, barrel 1, barrel 2, the bar on the right
+	portrait: {
+		back: [
+			[0, 0.6],
+			[0.28, 0.6],
+			[0.35, 0.665],
+			[0.48, 0.665],
+			[0.54, 0.71],
+			[0.7, 0.71],
+			[0.85, 0.735],
+			[1, 0.745],
+		],
+		// well in front of the barrels: the open floor in the middle of the room (the spin row
+		// above the bottom UI usually stops him earlier, see standOnFloor's feetLimit)
+		ahead: 0.11,
+		height: 0.3,
+	},
+};
+
+// his boots, from the feet anchor (bottom centre), as parts of his height (rumbelly.webp)
+export const MASCOT_BOOTS = { left: -0.18, right: 0.21 };
+
+// y of the floor's back edge at x (parts of the picture), straight lines between the points
+export const floorBackAt = (back: [number, number][], x: number) => {
+	if (x <= back[0][0]) return back[0][1];
+	for (let i = 1; i < back.length; i++) {
+		const [x0, y0] = back[i - 1];
+		const [x1, y1] = back[i];
+		if (x <= x1) return y0 + ((y1 - y0) * (x - x0)) / (x1 - x0);
+	}
+	return back[back.length - 1][1];
+};
+
+// Stands him on the floor, everything in screen px (y down). `back(x)`: the floor's back edge.
+// His feet go `ahead` in front of it, but up (not over the back edge) when the UI below him
+// (`feetLimit`) needs the room. `headLimit`: his head stays under it, he gets smaller instead
+// (portrait: the mug strip under the reels).
+export const standOnFloor = (options: {
+	x: number;
+	height: number;
+	ahead: number;
+	back: (x: number) => number;
+	feetLimit?: number;
+	headLimit?: number;
+	mirror?: boolean;
+}) => {
+	const { x, height, ahead, back, feetLimit = Infinity, headLimit = -Infinity } = options;
+	// the back edge behind both boots (a barrel behind one boot counts); mirrored, they swap sides
+	const side = options.mirror ? -1 : 1;
+	const boots = [0, 0.25, 0.5, 0.75, 1].map(
+		(t) =>
+			x + side * height * (MASCOT_BOOTS.left + t * (MASCOT_BOOTS.right - MASCOT_BOOTS.left)),
+	);
+	const backY = Math.max(...boots.map(back));
+	const feet = Math.max(Math.min(backY + ahead, feetLimit), backY);
+	return { feet, height: Math.max(0, Math.min(height, feet - headLimit)) };
 };
 
 // The bright spot the popups' dark veil leaves around him (free spins popups, big win), in board

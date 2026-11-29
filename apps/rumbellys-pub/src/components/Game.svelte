@@ -40,16 +40,24 @@
 	// our bet modes replace the SDK sample ones (boosts, super bonus, remote images)
 	stateMeta.betModeMeta = BET_MODE_META;
 
+	// portrait: the buttons take the bottom, so the studio name and the clock go to the top, in one
+	// line (top right, like a status bar): "TALUS PLAY  20:05"
+	const portrait = $derived(context.stateLayoutDerived.layoutType() === 'portrait');
+	let clockWidth = $state(0);
 	const studioNamePosition = $derived(
-		context.stateLayoutDerived.layoutType() === 'portrait'
-			? { x: context.stateLayoutDerived.canvasSizes().width - REM, y: REM * 0.6, anchor: { x: 1, y: 0 } }
+		portrait
+			? {
+					x: context.stateLayoutDerived.canvasSizes().width - REM - clockWidth - REM * 0.8,
+					y: REM * 0.6,
+					anchor: { x: 1, y: 0 },
+				}
 			: { x: REM, y: context.stateLayoutDerived.canvasSizes().height - REM * 0.6, anchor: { x: 0, y: 1 } },
 	);
 
-	// bottom right; in portrait the bet buttons take the bottom, so it goes under the studio name
+	// bottom right; in portrait right of the studio name
 	const clockPosition = $derived(
-		context.stateLayoutDerived.layoutType() === 'portrait'
-			? { x: context.stateLayoutDerived.canvasSizes().width - REM, y: REM * 1.8, anchor: { x: 1, y: 0 } }
+		portrait
+			? { x: context.stateLayoutDerived.canvasSizes().width - REM, y: REM * 0.6, anchor: { x: 1, y: 0 } }
 			: {
 					x: context.stateLayoutDerived.canvasSizes().width - REM,
 					y: context.stateLayoutDerived.canvasSizes().height - REM * 0.6,
@@ -117,9 +125,13 @@
 			{#snippet logo()}{/snippet}
 		</UI>
 
-		<!-- studio name: bottom left (like "PRAGMATIC PLAY"); top right in portrait, where the bet buttons take the bottom -->
+		<!-- studio name: bottom left (like "PRAGMATIC PLAY"); in portrait one line with the clock at the top -->
 		<Text {...studioNamePosition} {...cornerTextProps} text="TALUS PLAY" />
-		<UiClock {...clockPosition} {...cornerTextProps} />
+		<UiClock
+			{...clockPosition}
+			{...cornerTextProps}
+			onresize={(sizes: { width: number }) => (clockWidth = sizes.width)}
+		/>
 		<Win />
 		<FreeSpinIntro />
 		{#if ['desktop', 'landscape'].includes(context.stateLayoutDerived.layoutType())}

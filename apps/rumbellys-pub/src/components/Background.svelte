@@ -3,24 +3,15 @@
 
 	import LanternGlow from './LanternGlow.svelte';
 	import { getContext } from '../game/context';
-	import { BACKGROUND_RATIO } from '../game/stateLayout';
+	import { backgroundCover } from '../game/stateLayout';
 
 	const context = getContext();
 
 	const portrait = $derived(context.stateLayoutDerived.layoutType() === 'portrait');
 
-	// cover the whole canvas, keep the image ratio, crop what does not fit
-	const cover = $derived.by(() => {
-		const canvas = context.stateLayoutDerived.canvasSizes();
-		const ratio = portrait ? BACKGROUND_RATIO.portrait : BACKGROUND_RATIO.normal;
-		const fitHeight = canvas.width / canvas.height < ratio;
-		return {
-			x: canvas.width / 2,
-			y: canvas.height / 2,
-			width: fitHeight ? canvas.height * ratio : canvas.width,
-			height: fitHeight ? canvas.height : canvas.width / ratio,
-		};
-	});
+	// cover the whole canvas, keep the image ratio, crop what does not fit (Rumbelly's feet use
+	// the same rect to find the floor)
+	const cover = $derived(backgroundCover(context.stateLayoutDerived.canvasSizes(), portrait));
 </script>
 
 <Rectangle {...context.stateLayoutDerived.canvasSizes()} backgroundColor={0x000000} zIndex={-3} />

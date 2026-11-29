@@ -18,4 +18,4 @@
 	});
 </script>
 
-<UiLabel tiled {label} {value} stacked={props.stacked} valueMaxWidth={props.valueMaxWidth} />
+<UiLabel tiled {label} {value} {...props} />

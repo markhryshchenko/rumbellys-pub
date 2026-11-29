@@ -18,7 +18,6 @@
 		hasFrames,
 		mascotFrameKey,
 		MASCOT_CLIPS,
-		MASCOT_PLACEMENT,
 		MASCOT_CROSSFADE_MS,
 		MASCOT_FIDGET_PAUSE_MS,
 		mascotFrameGeometry,
@@ -28,9 +27,7 @@
 	// Clips, queue, frame size and the no-jerk rules: game/mascot.ts. A clip without frames shows
 	// rumbelly.webp.
 	const context = getContext();
-	const placement = $derived(
-		MASCOT_PLACEMENT[context.stateLayoutDerived.layoutType() === 'portrait' ? 'portrait' : 'normal'],
-	);
+	const placement = $derived(context.stateGameDerived.mascotPlacement());
 	const pictureHeight = $derived(placement.height * SYMBOL_SIZE);
 
 	const queue = createMascotQueue();
@@ -119,6 +116,7 @@
 	<Container
 		x={context.stateGameDerived.boardLayout().width + SYMBOL_SIZE * placement.x}
 		y={context.stateGameDerived.boardLayout().height + SYMBOL_SIZE * placement.y}
+		scale={{ x: placement.mirror ? -1 : 1, y: 1 }}
 	>
 		<Sprite key={currentKey} {...current} />
 		<!-- always mounted, so it always stays above the current frame -->

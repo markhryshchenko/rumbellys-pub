@@ -16,9 +16,10 @@
 	const { stateXstateDerived, eventEmitter } = getContext();
 	const { stateLayoutDerived } = getContextLayout();
 
-	// desktop: a cloth banner hanging left of the reels (Pragmatic-style); mobile: a round button.
+	// a cloth banner (Pragmatic-style): left of the reels on desktop, smaller in the phone layouts
+	// (they scale it); a round button only on the almost square tablet layout.
 	// The banner art ("buyBonusBanner" in the game's assets) is blank, the text is drawn here.
-	const banner = $derived(stateLayoutDerived.layoutType() === 'desktop');
+	const banner = $derived(stateLayoutDerived.layoutType() !== 'tablet');
 	const BANNER_ASPECT = 495 / 640; // banner.webp
 	const BANNER = { width: UI_BASE_SIZE * 1.75, height: (UI_BASE_SIZE * 1.75) / BANNER_ASPECT };
 	const sizes = $derived(banner ? BANNER : { width: UI_BASE_SIZE, height: UI_BASE_SIZE });
@@ -56,16 +57,19 @@
 		return 'default' as const;
 	};
 
-	// The red cloth is only the middle of banner.webp (about 0.25..0.75 of its width),
-	// text keeps a small margin inside it.
-	const CLOTH_TEXT_WIDTH = BANNER.width * 0.42;
+	// The red cloth is only the middle of banner.webp (about 0.2..0.8 of its width),
+	// text keeps a margin inside it. Phones show the banner smaller, so the text takes more of
+	// the cloth and starts bigger: it must stay readable (~11 px and more on a phone).
+	const compact = $derived(stateLayoutDerived.layoutType() !== 'desktop');
+	const clothTextWidth = $derived(BANNER.width * (compact ? 0.54 : 0.42));
+	const fontScale = $derived(compact ? 1.2 : 1);
 	const CAPTION_MAX_LINES = 2;
 
 	// caption: semibold; price (digits): bold
 	const textStyle = (size: number, fill: number, fontWeight: '600' | '800') => ({
 		align: 'center' as const,
 		wordWrap: true,
-		wordWrapWidth: CLOTH_TEXT_WIDTH,
+		wordWrapWidth: clothTextWidth,
 		fontFamily: UI_FONT_FAMILY,
 		fontWeight,
 		fontSize: size,
@@ -85,7 +89,7 @@
 		let style = textStyle(size, fill, fontWeight);
 		for (let step = 0; step < 12; step++) {
 			const metrics = CanvasTextMetrics.measureText(text, new TextStyle(style));
-			if (metrics.maxLineWidth <= CLOTH_TEXT_WIDTH && metrics.lines.length <= maxLines) break;
+			if (metrics.maxLineWidth <= clothTextWidth && metrics.lines.length <= maxLines) break;
 			style = textStyle(style.fontSize * 0.92, fill, fontWeight);
 		}
 		return style;
@@ -124,7 +128,7 @@
 						text={label}
 						style={fitStyle(
 							label,
-							UI_BASE_FONT_SIZE * 0.9 - 2,
+							(UI_BASE_FONT_SIZE * 0.9 - 2) * fontScale,
 							UI_COLORS.icon,
 							'600',
 							CAPTION_MAX_LINES,
@@ -134,7 +138,13 @@
 						y={BANNER.height * 0.6}
 						anchor={0.5}
 						text={price}
-						style={fitStyle(price, UI_BASE_FONT_SIZE * 0.8, UI_COLORS.accent, '800', 1)}
+						style={fitStyle(
+							price,
+							UI_BASE_FONT_SIZE * 0.8 * fontScale,
+							UI_COLORS.accent,
+							'800',
+							1,
+						)}
 					/>
 				</Container>
 			{:else}

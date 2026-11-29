@@ -6,10 +6,75 @@ import {
 	mascotFrameKey,
 	MASCOT_ASPECT,
 	MASCOT_CLIPS,
-	MASCOT_PLACEMENT,
+	MASCOT_FLOOR,
+	MASCOT_X,
 	mascotSpot,
+	floorBackAt,
+	standOnFloor,
 	type MascotClip,
 } from './mascot';
+
+describe('floorBackAt', () => {
+	const back: [number, number][] = [
+		[0.2, 0.5],
+		[0.6, 0.7],
+	];
+
+	it('runs straight between the points and stays flat past the ends', () => {
+		expect(floorBackAt(back, 0.4)).toBeCloseTo(0.6);
+		expect(floorBackAt(back, 0)).toBe(0.5);
+		expect(floorBackAt(back, 1)).toBe(0.7);
+	});
+
+	it('has floor lines from left to right inside the pictures', () => {
+		for (const floor of Object.values(MASCOT_FLOOR)) {
+			const xs = floor.back.map(([x]) => x);
+			expect(xs).toEqual([...xs].sort((a, b) => a - b));
+			for (const [x, y] of floor.back) {
+				expect(x).toBeGreaterThanOrEqual(0);
+				expect(y).toBeLessThanOrEqual(1);
+			}
+		}
+	});
+});
+
+describe('standOnFloor', () => {
+	const flat = () => 500; // the floor's back edge at y 500 everywhere
+
+	it('stands him in front of the back edge', () => {
+		expect(standOnFloor({ x: 100, height: 200, ahead: 30, back: flat })).toEqual({
+			feet: 530,
+			height: 200,
+		});
+	});
+
+	it('goes up for the UI, but never above the floor', () => {
+		const up = { x: 100, height: 200, ahead: 30, back: flat };
+		expect(standOnFloor({ ...up, feetLimit: 510 }).feet).toBe(510);
+		expect(standOnFloor({ ...up, feetLimit: 400 }).feet).toBe(500);
+	});
+
+	it('takes the back edge behind both boots (a barrel behind one of them)', () => {
+		const barrel = (x: number) => (x > 120 ? 560 : 500);
+		// boots from x - 0.18 * 200 to x + 0.21 * 200: the right one is over x 120
+		expect(standOnFloor({ x: 100, height: 200, ahead: 30, back: barrel }).feet).toBe(590);
+	});
+
+	it('swaps the boots when he is mirrored', () => {
+		// a barrel right of x 130; facing left, his right boot reaches x + 0.21 * 200,
+		// mirrored only x + 0.18 * 200
+		const barrel = (x: number) => (x > 130 ? 560 : 500);
+		const options = { x: 100, height: 200, ahead: 30, back: barrel };
+		expect(standOnFloor(options).feet).toBe(590);
+		expect(standOnFloor({ ...options, x: 110 }).feet).toBe(590); // right boot at 152
+		expect(standOnFloor({ ...options, x: 90, mirror: true }).feet).toBe(530); // ends at 126
+	});
+
+	it('gets smaller instead of putting his head over the limit', () => {
+		const fit = standOnFloor({ x: 100, height: 200, ahead: 30, back: flat, headLimit: 400 });
+		expect(fit).toEqual({ feet: 530, height: 130 });
+	});
+});
 
 // every clip with frames, so the queue logic can be tested before the art exists
 const clips = Object.fromEntries(
@@ -108,7 +173,10 @@ describe('mascot queue', () => {
 
 	it('keeps him (and a mug above his head) in the bright spot of the popups veil', () => {
 		const board = { width: 500, height: 300 };
-		for (const placement of Object.values(MASCOT_PLACEMENT)) {
+		const placements = Object.values(MASCOT_X).flatMap((x) =>
+			[1.5, 2.5, 4].map((height) => ({ x, y: 1.5, height })),
+		);
+		for (const placement of placements) {
 			const spot = mascotSpot(placement, 100, board);
 			const feet = { x: board.width + placement.x * 100, y: board.height + placement.y * 100 };
 			const height = placement.height * 100;

@@ -22,5 +22,5 @@
 </script>
 
 <Container eventMode="static" cursor={disabled ? 'not-allowed' : 'pointer'} onpointerup={onpress}>
-	<UiLabel tiled {label} {value} stacked={props.stacked} valueMaxWidth={props.valueMaxWidth} />
+	<UiLabel tiled {label} {value} {...props} />
 </Container>

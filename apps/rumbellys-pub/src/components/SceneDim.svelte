@@ -5,7 +5,7 @@
 	import BoardContainer from './BoardContainer.svelte';
 	import { getContext } from '../game/context';
 	import { SYMBOL_SIZE } from '../game/constants';
-	import { MASCOT_PLACEMENT, mascotSpot } from '../game/mascot';
+	import { mascotSpot } from '../game/mascot';
 
 	// Dark veil under the popups (free spins intro / outro, big win). Rumbelly stays bright: he
 	// reacts to these moments, so the veil has a soft hole around him (mascotSpot).
@@ -19,7 +19,7 @@
 
 	const spot = $derived(
 		mascotSpot(
-			MASCOT_PLACEMENT[context.stateLayoutDerived.layoutType() === 'portrait' ? 'portrait' : 'normal'],
+			context.stateGameDerived.mascotPlacement(),
 			SYMBOL_SIZE,
 			context.stateGameDerived.boardLayout(),
 		),

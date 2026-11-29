@@ -13,6 +13,9 @@
 		stacked?: boolean;
 		// the amount's font gets smaller when the text is wider than this
 		valueMaxWidth?: number;
+		// one line, the amount right after the caption: 'left' starts at x 0, 'right' ends at x 0,
+		// 'center' is centred on x 0
+		inline?: 'left' | 'center' | 'right';
 	};
 
 	const props: Props = $props();
@@ -43,9 +46,43 @@
 		if (width <= props.valueMaxWidth) return valueStyleBase;
 		return { ...valueStyleBase, fontSize: (UI_BASE_FONT_SIZE * props.valueMaxWidth) / width };
 	});
+
+	// inline: the gap between the caption and the amount
+	const INLINE_GAP = UI_BASE_FONT_SIZE * 0.3;
+	const inlineLabelWidth = $derived(
+		CanvasTextMetrics.measureText(props.label, new TextStyle(labelStyle)).width,
+	);
+	const inlineValueWidth = $derived(
+		CanvasTextMetrics.measureText(props.value, new TextStyle(valueStyle)).width,
+	);
 </script>
 
-{#if props.stacked}
+{#if props.inline === 'left'}
+	<Text anchor={{ x: 0, y: 0.5 }} text={props.label} style={labelStyle} />
+	<Text
+		anchor={{ x: 0, y: 0.5 }}
+		text={props.value}
+		style={valueStyle}
+		x={inlineLabelWidth + INLINE_GAP}
+	/>
+{:else if props.inline === 'center'}
+	{@const left = -(inlineLabelWidth + INLINE_GAP + inlineValueWidth) / 2}
+	<Text anchor={{ x: 0, y: 0.5 }} text={props.label} style={labelStyle} x={left} />
+	<Text
+		anchor={{ x: 0, y: 0.5 }}
+		text={props.value}
+		style={valueStyle}
+		x={left + inlineLabelWidth + INLINE_GAP}
+	/>
+{:else if props.inline === 'right'}
+	<Text
+		anchor={{ x: 1, y: 0.5 }}
+		text={props.label}
+		style={labelStyle}
+		x={-inlineValueWidth - INLINE_GAP}
+	/>
+	<Text anchor={{ x: 1, y: 0.5 }} text={props.value} style={valueStyle} />
+{:else if props.stacked}
 	<Text anchor={{ x: 0.5, y: 0 }} text={props.label} style={labelStyle} />
 	<!-- a smaller amount stays on the same middle line -->
 	<Text

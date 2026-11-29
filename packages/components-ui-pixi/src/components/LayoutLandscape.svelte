@@ -2,18 +2,38 @@
 	import { stateUi } from 'state-shared';
 	import { BLACK } from 'constants-shared/colors';
 	import { MainContainer } from 'components-layout';
-	import { Container, Rectangle, anchorToPivot } from 'pixi-svelte';
+	import { Container, Rectangle } from 'pixi-svelte';
 
-	import { LANDSCAPE_BASE_SIZE, LANDSCAPE_BACKGROUND_WIDTH_LIST } from '../constants';
 	import type { LayoutUiProps } from '../types';
 	import { getContext } from '../context';
 
 	const props: LayoutUiProps = $props();
 	const context = getContext();
 
-	// balance / win / bet are 490 apart (scale 0.8): long amounts shrink to 450 so they never touch
+	// Phone landscape, in the standard 1920 x 1080 space (bottom aligned). Both thumbs hold the
+	// phone at the sides, so:
+	// - right column (right thumb): the big spin in the middle, bet + above and - below it,
+	//   autoplay at the top, turbo at the bottom;
+	// - left side (left thumb): the buy bonus flag left of the reels, the menu at the bottom;
+	// - balance / win / bet in one row at the bottom, under the reels.
+	// Between the reels and the column the scene is free: Rumbelly stands there.
+	const H =$derived(context.stateLayoutDerived.mainLayoutStandard().height);
+
+	const COLUMN_X = 1920 - 140;
+	const SPIN_SCALE = 1; // 150 (the other buttons: 0.8 -> 96 drawn, 120 to touch)
+	const BUTTON_SCALE = 0.8;
+	const STEP_Y = 145; // + / - from the spin's centre
+	const EDGE_Y = 290; // autoplay / turbo from the spin's centre
+
+	const ROW_Y = 1080 - 125; // balance / win / bet captions
+	const LABELS_X = [470, 810, 1150];
 	const LABELS_SCALE = 0.8;
-	const VALUE_MAX_WIDTH = 450 / LABELS_SCALE;
+	// labels are 340 apart: long amounts shrink to 300 so they never touch
+	const VALUE_MAX_WIDTH = 300 / LABELS_SCALE;
+
+	// above the studio name in the bottom left corner
+	const MENU = { x: 110, y: 1080 - 230 };
+	const BANNER = { x: 200, top: 290, scale: 0.72 };
 </script>
 
 <Container x={20}>
@@ -25,68 +45,47 @@
 </Container>
 
 <MainContainer standard alignVertical="bottom">
-	<Container
-		x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5}
-		y={context.stateLayoutDerived.mainLayoutStandard().height - LANDSCAPE_BASE_SIZE - 40}
-		pivot={anchorToPivot({
-			anchor: { x: 0.5, y: 0 },
-			sizes: {
-				height: LANDSCAPE_BASE_SIZE,
-				width: LANDSCAPE_BACKGROUND_WIDTH_LIST.reduce((sum, width) => sum + width, 0),
-			},
-		})}
-	>
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5 - 90} x={85 + 20} scale={0.8}>
-			{@render props.buttonMenu({ anchor: 0.5 })}
-		</Container>
-
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5 - 90} x={220 + 20} scale={0.8}>
-			{@render props.buttonBuyBonus({ anchor: 0.5 })}
-		</Container>
-
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5} x={420} scale={LABELS_SCALE}>
-			{@render props.amountBalance({ stacked: true, valueMaxWidth: VALUE_MAX_WIDTH })}
-		</Container>
-
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5} x={910} scale={LABELS_SCALE}>
-			{@render props.amountWin({ stacked: true, valueMaxWidth: VALUE_MAX_WIDTH })}
-		</Container>
-
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5} x={1400} scale={LABELS_SCALE}>
-			{@render props.amountBet({ stacked: true, valueMaxWidth: VALUE_MAX_WIDTH })}
-		</Container>
-
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5 - 90} x={1580} scale={0.8}>
-			{@render props.buttonDecrease({ anchor: 0.5 })}
-		</Container>
-
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5 - 90} x={1715} scale={0.8}>
-			{@render props.buttonIncrease({ anchor: 0.5 })}
-		</Container>
+	<!-- left -->
+	<Container x={BANNER.x} y={BANNER.top} scale={BANNER.scale}>
+		{@render props.buttonBuyBonus({ anchor: { x: 0.5, y: 0 } })}
 	</Container>
 
-	<Container
-		x={context.stateLayoutDerived.mainLayoutStandard().width - 60}
-		y={context.stateLayoutDerived.mainLayoutStandard().height * 0.5}
-		pivot={anchorToPivot({
-			anchor: { x: 1, y: 0.5 },
-			sizes: {
-				height: LANDSCAPE_BASE_SIZE,
-				width: LANDSCAPE_BASE_SIZE,
-			},
-		})}
-	>
-		<Container x={LANDSCAPE_BASE_SIZE * 0.5} y={LANDSCAPE_BASE_SIZE * 0.5 - 140} scale={0.8}>
-			{@render props.buttonAutoSpin({ anchor: 0.5 })}
-		</Container>
+	<Container {...MENU} scale={BUTTON_SCALE}>
+		{@render props.buttonMenu({ anchor: 0.5 })}
+	</Container>
 
-		<Container x={LANDSCAPE_BASE_SIZE * 0.5} y={LANDSCAPE_BASE_SIZE * 0.5} scale={0.8}>
-			{@render props.buttonBet({ anchor: 0.5 })}
-		</Container>
+	<!-- bottom row -->
+	<Container x={LABELS_X[0]} y={ROW_Y} scale={LABELS_SCALE}>
+		{@render props.amountBalance({ stacked: true, valueMaxWidth: VALUE_MAX_WIDTH })}
+	</Container>
 
-		<Container x={LANDSCAPE_BASE_SIZE * 0.5} y={LANDSCAPE_BASE_SIZE * 0.5 + 140} scale={0.8}>
-			{@render props.buttonTurbo({ anchor: 0.5 })}
-		</Container>
+	<Container x={LABELS_X[1]} y={ROW_Y} scale={LABELS_SCALE}>
+		{@render props.amountWin({ stacked: true, valueMaxWidth: VALUE_MAX_WIDTH })}
+	</Container>
+
+	<Container x={LABELS_X[2]} y={ROW_Y} scale={LABELS_SCALE}>
+		{@render props.amountBet({ stacked: true, valueMaxWidth: VALUE_MAX_WIDTH })}
+	</Container>
+
+	<!-- right column -->
+	<Container x={COLUMN_X} y={H * 0.5 - EDGE_Y} scale={BUTTON_SCALE}>
+		{@render props.buttonAutoSpin({ anchor: 0.5 })}
+	</Container>
+
+	<Container x={COLUMN_X} y={H * 0.5 - STEP_Y} scale={BUTTON_SCALE}>
+		{@render props.buttonIncrease({ anchor: 0.5 })}
+	</Container>
+
+	<Container x={COLUMN_X} y={H * 0.5} scale={SPIN_SCALE}>
+		{@render props.buttonBet({ anchor: 0.5 })}
+	</Container>
+
+	<Container x={COLUMN_X} y={H * 0.5 + STEP_Y} scale={BUTTON_SCALE}>
+		{@render props.buttonDecrease({ anchor: 0.5 })}
+	</Container>
+
+	<Container x={COLUMN_X} y={H * 0.5 + EDGE_Y} scale={BUTTON_SCALE}>
+		{@render props.buttonTurbo({ anchor: 0.5 })}
 	</Container>
 </MainContainer>
 
@@ -104,28 +103,26 @@
 		onpointerup={() => (stateUi.menuOpen = false)}
 	/>
 
+	<!-- opens upwards from the menu button (the close button takes its place) -->
 	<MainContainer standard alignVertical="bottom">
-		<Container
-			x={165}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - LANDSCAPE_BASE_SIZE - 130}
-		>
-			<Container scale={0.8} y={LANDSCAPE_BASE_SIZE * 0.5 - 150 - 170 * 3}>
+		<Container {...MENU}>
+			<Container scale={BUTTON_SCALE} y={-150 * 4}>
 				{@render props.buttonPayTable({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={LANDSCAPE_BASE_SIZE * 0.5 - 150 - 170 * 2}>
+			<Container scale={BUTTON_SCALE} y={-150 * 3}>
 				{@render props.buttonGameRules({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={LANDSCAPE_BASE_SIZE * 0.5 - 150 - 170 * 1}>
+			<Container scale={BUTTON_SCALE} y={-150 * 2}>
 				{@render props.buttonSettings({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={LANDSCAPE_BASE_SIZE * 0.5 - 150}>
+			<Container scale={BUTTON_SCALE} y={-150}>
 				{@render props.buttonSoundSwitch({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={LANDSCAPE_BASE_SIZE * 0.5}>
+			<Container scale={BUTTON_SCALE}>
 				{@render props.buttonMenuClose({ anchor: 0.5 })}
 			</Container>
 		</Container>

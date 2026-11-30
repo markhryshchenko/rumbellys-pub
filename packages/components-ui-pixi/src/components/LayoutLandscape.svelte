@@ -33,7 +33,12 @@
 
 	// above the studio name in the bottom left corner
 	const MENU = { x: 110, y: 1080 - 230 };
-	const BANNER = { x: 200, top: 290, scale: 0.72 };
+	// The banner hangs right at the reel frame's left post, like on desktop (where its right edge is
+	// 350 scene units left of the board centre). Phone landscape: the scene is 1600 x 900 (1 scene
+	// unit = 1.2 UI units, both centred) and the board centre is at 800 - 100 (LANDSCAPE_BOARD_SHIFT
+	// in the game), so the banner's right edge is at 960 + (700 - 350 - 800) * 1.2 = 420 and its
+	// centre 420 - half the banner (UI_BASE_SIZE * 1.75 / 2 * 0.72 = 94.5) = 326.
+	const BANNER = { x: 326, top: 290, scale: 0.72 };
 </script>
 
 <Container x={20}>

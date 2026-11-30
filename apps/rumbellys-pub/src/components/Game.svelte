@@ -43,6 +43,23 @@
 	// portrait: the buttons take the bottom, so the studio name and the clock go to the top, in one
 	// line (top right, like a status bar): "TALUS PLAY  20:05"
 	const portrait = $derived(context.stateLayoutDerived.layoutType() === 'portrait');
+	// The corner texts are in screen pixels. In a small window (Stake popout S 400x225, popout L
+	// 800x450) they shrink with the window height, so they do not run into BALANCE on the left and
+	// stay small next to the reels; from 700 px high (and in portrait) they keep their full size.
+	const CORNER_FULL_HEIGHT = 700;
+	const CORNER_MIN_SCALE = 0.55;
+	const cornerUnit = $derived(
+		portrait
+			? REM
+			: REM *
+					Math.min(
+						1,
+						Math.max(
+							CORNER_MIN_SCALE,
+							context.stateLayoutDerived.canvasSizes().height / CORNER_FULL_HEIGHT,
+						),
+					),
+	);
 	let clockWidth = $state(0);
 	const studioNamePosition = $derived(
 		portrait
@@ -51,7 +68,11 @@
 					y: REM * 0.6,
 					anchor: { x: 1, y: 0 },
 				}
-			: { x: REM, y: context.stateLayoutDerived.canvasSizes().height - REM * 0.6, anchor: { x: 0, y: 1 } },
+			: {
+					x: cornerUnit,
+					y: context.stateLayoutDerived.canvasSizes().height - cornerUnit * 0.6,
+					anchor: { x: 0, y: 1 },
+				},
 	);
 
 	// bottom right; in portrait right of the studio name
@@ -59,23 +80,23 @@
 		portrait
 			? { x: context.stateLayoutDerived.canvasSizes().width - REM, y: REM * 0.6, anchor: { x: 1, y: 0 } }
 			: {
-					x: context.stateLayoutDerived.canvasSizes().width - REM,
-					y: context.stateLayoutDerived.canvasSizes().height - REM * 0.6,
+					x: context.stateLayoutDerived.canvasSizes().width - cornerUnit,
+					y: context.stateLayoutDerived.canvasSizes().height - cornerUnit * 0.6,
 					anchor: { x: 1, y: 1 },
 				},
 	);
 
 	// the studio name and the clock share one look
-	const cornerTextProps = {
+	const cornerTextProps = $derived({
 		alpha: 0.75,
 		style: {
 			fontFamily: UI_FONT_FAMILY,
-			fontSize: REM * 0.85,
+			fontSize: cornerUnit * 0.85,
 			fontWeight: '300',
-			letterSpacing: REM * 0.1,
+			letterSpacing: cornerUnit * 0.1,
 			fill: 0xffffff,
 		},
-	} as const;
+	} as const);
 
 	onMount(() => (context.stateLayout.showLoadingScreen = true));
 

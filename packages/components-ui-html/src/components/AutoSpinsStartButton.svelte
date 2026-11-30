@@ -29,9 +29,32 @@
 	};
 </script>
 
-<Button disabled={!stateBetDerived.isBetCostAvailable()} onclick={startAutoBet}>
-	<BaseIcon width="100%" height="3rem" />
-	<BaseButtonContent>
-		<span style="font-size: 1rem;">{i18nDerived.startAutoplay()}</span>
-	</BaseButtonContent>
-</Button>
+<div class="start">
+	<Button disabled={!stateBetDerived.isBetCostAvailable()} onclick={startAutoBet}>
+		<BaseIcon width="100%" height="3rem" />
+		<BaseButtonContent>
+			<span style="font-size: 1rem;">{i18nDerived.startAutoplay()}</span>
+		</BaseButtonContent>
+	</Button>
+	<!-- Engine: a disabled play control must say why -->
+	{#if !stateBetDerived.isBetCostAvailable()}
+		<span class="low-balance" role="status">{i18nDerived.insufficientFunds()}</span>
+	{/if}
+</div>
+
+<style>
+	.start {
+		display: flex;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0.5rem;
+		width: 100%;
+	}
+
+	.low-balance {
+		font-size: 0.8rem;
+		text-align: center;
+		white-space: normal;
+		opacity: 0.85;
+	}
+</style>

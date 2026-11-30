@@ -39,6 +39,14 @@ export default {
 		'इस दांव के लिए पर्याप्त बैलेंस नहीं है। कृपया अपने खाते में राशि जोड़ें या दांव कम करें।',
 	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
 		'यह दांव इस मोड की सीमा ({max}) से अधिक है। कृपया दांव का स्तर कम करें।',
+	'SOMETHING WENT WRONG. PLEASE RELOAD THE GAME.':
+		'कुछ गलत हो गया। कृपया गेम फिर से लोड करें।',
+	'THE REQUEST WAS NOT ACCEPTED. PLEASE RELOAD THE GAME.':
+		'अनुरोध स्वीकार नहीं हुआ। कृपया गेम फिर से लोड करें।',
+	'YOUR LIMIT HAS BEEN REACHED. PLEASE CHECK THE LIMITS ON YOUR ACCOUNT.':
+		'आपकी सीमा पूरी हो गई है। कृपया अपने खाते की सीमाएँ देखें।',
+	'TOO MANY REQUESTS. PLEASE TRY AGAIN IN A MOMENT.':
+		'बहुत अधिक अनुरोध। कृपया थोड़ी देर में फिर से प्रयास करें।',
 	'LOSS LIMIT REACHED': 'हानि सीमा पूरी हो गई',
 	'SINGLE WIN LIMIT REACHED': 'एकल जीत सीमा पूरी हो गई',
 	'{current} OF {total}': '{total} में से {current}',

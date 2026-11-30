@@ -39,6 +39,14 @@ export default {
 		'НЕДОСТАТОЧНО СРЕДСТВ ДЛЯ ЭТОЙ СТАВКИ. ПОПОЛНИТЕ СЧЁТ ИЛИ УМЕНЬШИТЕ СТАВКУ.',
 	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
 		'ЭТА СТАВКА ВЫШЕ ЛИМИТА ДЛЯ ЭТОГО РЕЖИМА ({max}). УМЕНЬШИТЕ СТАВКУ.',
+	'SOMETHING WENT WRONG. PLEASE RELOAD THE GAME.':
+		'ЧТО-ТО ПОШЛО НЕ ТАК. ПЕРЕЗАГРУЗИТЕ ИГРУ.',
+	'THE REQUEST WAS NOT ACCEPTED. PLEASE RELOAD THE GAME.':
+		'ЗАПРОС НЕ ПРИНЯТ. ПЕРЕЗАГРУЗИТЕ ИГРУ.',
+	'YOUR LIMIT HAS BEEN REACHED. PLEASE CHECK THE LIMITS ON YOUR ACCOUNT.':
+		'ДОСТИГНУТ ВАШ ЛИМИТ. ПРОВЕРЬТЕ ЛИМИТЫ В СВОЁМ АККАУНТЕ.',
+	'TOO MANY REQUESTS. PLEASE TRY AGAIN IN A MOMENT.':
+		'СЛИШКОМ МНОГО ЗАПРОСОВ. ПОПРОБУЙТЕ ЕЩЁ РАЗ ЧЕРЕЗ МГНОВЕНИЕ.',
 	'LOSS LIMIT REACHED': 'ДОСТИГНУТ ЛИМИТ ПРОИГРЫША',
 	'SINGLE WIN LIMIT REACHED': 'ДОСТИГНУТ ЛИМИТ РАЗОВОГО ВЫИГРЫША',
 	'{current} OF {total}': '{current} ИЗ {total}',

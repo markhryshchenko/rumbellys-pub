@@ -8,7 +8,7 @@
 	import { onMount, type Snippet } from 'svelte';
 	import type { Messages } from '@lingui/core';
 
-	import { stateUrlDerived, type Language } from 'state-shared';
+	import { stateConfig, stateUrlDerived, type Language } from 'state-shared';
 	import type { MessagesMap } from 'utils-shared/i18n';
 
 	type Props = {
@@ -24,7 +24,8 @@
 	let loaded = $state(false);
 
 	const pickLanguage = (): { lang: Language; messages: Messages } => {
-		if (stateUrlDerived.social()) {
+		// social casino (stake.us): the URL flag or the RGS jurisdiction (authenticate runs before this)
+		if (stateUrlDerived.social() || stateConfig.jurisdiction?.socialCasino) {
 			return { lang: 'en', messages: { ...props.messagesMap.en, ...props.socialMessages } };
 		}
 		const lang = stateUrlDerived.lang();

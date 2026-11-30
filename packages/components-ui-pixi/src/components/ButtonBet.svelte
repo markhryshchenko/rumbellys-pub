@@ -4,7 +4,7 @@
 
 	import { Button, type ButtonProps } from 'components-pixi';
 	import { OnHotkey } from 'components-shared';
-	import { stateBetDerived } from 'state-shared';
+	import { stateBetDerived, stateModal, stateUi } from 'state-shared';
 	import { waitForTimeout } from 'utils-shared/wait';
 
 	import UiRound from './UiRound.svelte';
@@ -15,7 +15,12 @@
 
 	const props: Partial<Omit<ButtonProps, 'children'>> = $props();
 	const context = getContext();
-	const disabled = $derived(!stateBetDerived.isBetCostAvailable());
+	// Engine: with too little balance the button looks disabled but still answers a press: the bet
+	// is stopped before /play and the player sees why (checkBalanceForBet, createPrimaryMachines)
+	const lowBalance = $derived(!stateBetDerived.isBetCostAvailable());
+	// Engine: the space bar does nothing while a window (bet menu, autoplay, buy confirm, rules) or
+	// the side menu is open, so it never starts a round behind them
+	const hotkeyDisabled = $derived(stateModal.modal !== null || stateUi.menuOpen);
 	const sizes = { width: UI_BASE_SIZE, height: UI_BASE_SIZE };
 
 	// Idle hint: 3 s after the game becomes idle the arrows make one turn in 2 s,
@@ -50,8 +55,8 @@
 <ButtonBetProvider>
 	{#snippet children({ key, onpress })}
 		{@const stop = key === 'stop_default' || key === 'stop_disabled'}
-		<OnHotkey hotkey="Space" {disabled} {onpress} />
-		<Button {...props} {sizes} {onpress} {disabled}>
+		<OnHotkey hotkey="Space" disabled={hotkeyDisabled} {onpress} />
+		<Button {...props} {sizes} {onpress}>
 			{#snippet children({ center, hovered, pressed })}
 				<UiRound
 					{...center}
@@ -59,7 +64,7 @@
 					fillAlpha={UI_COLORS.spinFillAlpha}
 					{hovered}
 					{pressed}
-					disabled={disabled || key === 'spin_disabled' || key === 'stop_disabled'}
+					disabled={(lowBalance && !stop) || key === 'spin_disabled' || key === 'stop_disabled'}
 				>
 					<UiIcon
 						name={stop ? 'stop' : 'spin'}

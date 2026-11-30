@@ -40,6 +40,14 @@ export default {
 		'余额不足，无法进行此投注。请为账户充值或降低投注额。',
 	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
 		'此投注超过该模式的上限（{max}）。请降低投注额。',
+	'SOMETHING WENT WRONG. PLEASE RELOAD THE GAME.':
+		'出现问题。请重新加载游戏。',
+	'THE REQUEST WAS NOT ACCEPTED. PLEASE RELOAD THE GAME.':
+		'请求未被接受。请重新加载游戏。',
+	'YOUR LIMIT HAS BEEN REACHED. PLEASE CHECK THE LIMITS ON YOUR ACCOUNT.':
+		'您已达到限额。请检查您账户中的限额设置。',
+	'TOO MANY REQUESTS. PLEASE TRY AGAIN IN A MOMENT.':
+		'请求过多。请稍后再试。',
 	'LOSS LIMIT REACHED': '已达到亏损上限',
 	'SINGLE WIN LIMIT REACHED': '已达到单次赢额上限',
 	'{current} OF {total}': '{current} / {total}',

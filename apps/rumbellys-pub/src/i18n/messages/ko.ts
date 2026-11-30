@@ -39,6 +39,14 @@ export default {
 		'이 베팅에 필요한 잔액이 부족합니다. 계정에 입금하거나 베팅 금액을 낮추세요.',
 	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
 		'이 베팅은 이 모드의 한도({max})를 초과합니다. 베팅 레벨을 낮춰 주세요.',
+	'SOMETHING WENT WRONG. PLEASE RELOAD THE GAME.':
+		'문제가 발생했습니다. 게임을 다시 불러와 주세요.',
+	'THE REQUEST WAS NOT ACCEPTED. PLEASE RELOAD THE GAME.':
+		'요청이 수락되지 않았습니다. 게임을 다시 불러와 주세요.',
+	'YOUR LIMIT HAS BEEN REACHED. PLEASE CHECK THE LIMITS ON YOUR ACCOUNT.':
+		'한도에 도달했습니다. 계정의 한도를 확인해 주세요.',
+	'TOO MANY REQUESTS. PLEASE TRY AGAIN IN A MOMENT.':
+		'요청이 너무 많습니다. 잠시 후 다시 시도해 주세요.',
 	'LOSS LIMIT REACHED': '손실 한도에 도달했습니다',
 	'SINGLE WIN LIMIT REACHED': '단일 당첨 한도에 도달했습니다',
 	'{current} OF {total}': '{current} / {total}',

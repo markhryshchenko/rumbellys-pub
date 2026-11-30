@@ -18,6 +18,14 @@ export const i18nDerived = {
 	notification: () => stateI18nDerived.translate('NOTIFICATION'),
 	autoSpinsStopInfo: () => stateI18nDerived.translate('AUTO PLAY HAS STOPPED DUE TO'),
 	insufficientFunds: () => stateI18nDerived.translate('INSUFFICIENT FUNDS TO PLACE THIS BET. PLEASE ADD FUNDS TO YOUR ACCOUNT OR LOWER THE BET LEVEL.'),
+	// error window (ModalError): one text per RGS error code, no restricted words for social mode
+	errorGeneral: () => stateI18nDerived.translate('SOMETHING WENT WRONG. PLEASE RELOAD THE GAME.'),
+	errorNotAccepted: () =>
+		stateI18nDerived.translate('THE REQUEST WAS NOT ACCEPTED. PLEASE RELOAD THE GAME.'),
+	errorLimit: () =>
+		stateI18nDerived.translate('YOUR LIMIT HAS BEEN REACHED. PLEASE CHECK THE LIMITS ON YOUR ACCOUNT.'),
+	errorTooManyRequests: () =>
+		stateI18nDerived.translate('TOO MANY REQUESTS. PLEASE TRY AGAIN IN A MOMENT.'),
 	modeMaxBet: (max: string) =>
 		stateI18nDerived.translate(
 			'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.',

@@ -39,6 +39,14 @@ export default {
 		'このベットに必要な残高が不足しています。アカウントに入金するか、ベット額を下げてください。',
 	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
 		'このベットはこのモードの上限（{max}）を超えています。ベットレベルを下げてください。',
+	'SOMETHING WENT WRONG. PLEASE RELOAD THE GAME.':
+		'問題が発生しました。ゲームを再読み込みしてください。',
+	'THE REQUEST WAS NOT ACCEPTED. PLEASE RELOAD THE GAME.':
+		'リクエストが受け付けられませんでした。ゲームを再読み込みしてください。',
+	'YOUR LIMIT HAS BEEN REACHED. PLEASE CHECK THE LIMITS ON YOUR ACCOUNT.':
+		'上限に達しました。アカウントの上限設定をご確認ください。',
+	'TOO MANY REQUESTS. PLEASE TRY AGAIN IN A MOMENT.':
+		'リクエストが多すぎます。しばらくしてからもう一度お試しください。',
 	'LOSS LIMIT REACHED': '損失上限に達しました',
 	'SINGLE WIN LIMIT REACHED': '1回の獲得上限に達しました',
 	'{current} OF {total}': '{current} / {total}',

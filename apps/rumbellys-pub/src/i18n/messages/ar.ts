@@ -39,6 +39,14 @@ export default {
 		'الرصيد غير كافٍ لهذا الرهان. يرجى إضافة رصيد إلى حسابك أو تخفيض الرهان.',
 	'THIS BET IS ABOVE THE LIMIT FOR THIS MODE ({max}). PLEASE LOWER THE BET LEVEL.':
 		'هذا الرهان أعلى من الحد المسموح لهذا الوضع ({max}). يرجى تخفيض مستوى الرهان.',
+	'SOMETHING WENT WRONG. PLEASE RELOAD THE GAME.':
+		'حدث خطأ ما. يرجى إعادة تحميل اللعبة.',
+	'THE REQUEST WAS NOT ACCEPTED. PLEASE RELOAD THE GAME.':
+		'لم يتم قبول الطلب. يرجى إعادة تحميل اللعبة.',
+	'YOUR LIMIT HAS BEEN REACHED. PLEASE CHECK THE LIMITS ON YOUR ACCOUNT.':
+		'لقد بلغت الحد المسموح. يرجى التحقق من الحدود في حسابك.',
+	'TOO MANY REQUESTS. PLEASE TRY AGAIN IN A MOMENT.':
+		'طلبات كثيرة جدًا. يرجى المحاولة مرة أخرى بعد لحظة.',
 	'LOSS LIMIT REACHED': 'تم بلوغ حد الخسارة',
 	'SINGLE WIN LIMIT REACHED': 'تم بلوغ حد الربح الفردي',
 	'{current} OF {total}': '{current} من {total}',

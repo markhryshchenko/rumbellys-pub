@@ -46,6 +46,10 @@
 			</BaseTitle>
 			<BaseScrollable type="column">
 				<span class="dialog">{stateI18nDerived.translate(mode.text.dialog, { price })}</span>
+				<!-- Engine: CONFIRM is disabled without enough balance, so say why -->
+				{#if !affordable}
+					<span class="low-balance" role="status">{i18nDerived.insufficientFunds()}</span>
+				{/if}
 			</BaseScrollable>
 			<BaseButtonWrap type="max-width">
 				<Button
@@ -71,5 +75,12 @@
 	.dialog {
 		text-align: center;
 		white-space: pre-line;
+	}
+
+	.low-balance {
+		font-size: 0.8rem;
+		text-align: center;
+		white-space: normal;
+		opacity: 0.85;
 	}
 </style>

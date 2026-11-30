@@ -15,7 +15,7 @@
 	const disabled = $derived.by(() => {
 		if (stateBet.isSpaceHold) return true;
 		if (!context.stateXstateDerived.isIdle() && !stateBetDerived.hasAutoBetCounter()) return true;
-		if (!stateBetDerived.isBetCostAvailable()) return true;
+		// low balance: the autoplay window still opens and says why START is disabled
 		return false;
 	});
 
